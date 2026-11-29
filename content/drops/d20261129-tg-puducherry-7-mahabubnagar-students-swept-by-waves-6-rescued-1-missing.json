@@ -1,0 +1,139 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-55",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "safety",
+ "hook": "Puducherry: *6 of 7* Telangana students rescued from waves, one missing",
+ "hook_b": "Puducherry: *6 of 7* Telangana students rescued from waves, one missing",
+ "tldr": "Seven students from Mahabubnagar district were caught by strong waves while bathing in the Bay of Bengal during an excursion to Puducherry; six were rescued.",
+ "beats": {
+  "what": "Lifeguards brought six students ashore; one was swept away and remains missing.",
+  "why": "Strong waves hit the students while they were bathing in the sea during the trip.",
+  "care": "The six rescued students are getting first aid while the Coast Guard, marine police and lifeguards search jointly."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌊",
+    "label": "Strong waves while bathing"
+   }
+  ],
+  "event": {
+   "icon": "🛟",
+   "label": "7 students swept away"
+  },
+  "effects": [
+   {
+    "icon": "🔎",
+    "label": "6 rescued by lifeguards"
+   },
+   {
+    "icon": "🔎",
+    "label": "Joint search for 1"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "All seven were preliminarily identified as being from Mahabubnagar district, Telangana Today reported."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "On a beach trip, do you get into the sea?",
+   "opts": [
+    "Yes, deep in",
+    "Only ankle-deep",
+    "I stay on the sand",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Were lifeguards or warning flags posted where the students entered the water?"
+   ],
+   "facts": [
+    {
+     "big": "7",
+     "t": "All *7* students were preliminarily identified as from Mahabubnagar district.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/puducherry-six-telangana-students-rescued-from-sea-one"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "icons",
+   "n": 6,
+   "of": 7,
+   "icon": "🛟",
+   "d": "6 of 7",
+   "l": "Students rescued by lifeguards",
+   "tone": "neutral",
+   "verdict": "Six safe and getting first aid; one still being searched for."
+  },
+  {
+   "t": "timeline",
+   "l": "What happened",
+   "steps": [
+    {
+     "t": "Bathing",
+     "e": "7 students hit by strong waves"
+    },
+    {
+     "t": "Rescue",
+     "e": "Lifeguards bring 6 ashore"
+    },
+    {
+     "t": "Search",
+     "e": "Coast Guard, marine police, lifeguards look for 1"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Search operations are under way."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "1",
+  "label": "student still missing",
+  "motion": "drift",
+  "scene": [
+   "🌊",
+   "🛟",
+   "🔎"
+  ]
+ },
+ "watch": "Updates from the Coast Guard and marine police search off Puducherry.",
+ "thread": "tg-puducherry-7-mahabubnagar-students-swept-by-waves-6-rescued-1-missing",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "Six Telangana students rescued after being swept away by waves in Puducherry, one missing",
+   "url": "https://telanganatoday.com/puducherry-six-telangana-students-rescued-from-sea-one"
+  }
+ ],
+ "updated": 1795953403272,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/11/puducherry-six-telangana-students-rescued-from-sea-one-a29ff4c8.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "Waves swept away *7* Mahabubnagar students on a Puducherry excursion; one still missing",
+ "twist": "Local lifeguards spotted them and pulled six ashore; the Coast Guard and marine police are now searching for the seventh.",
+ "areas": [
+  "Mahabubnagar",
+  "Puducherry"
+ ],
+ "layer": "state"
+}

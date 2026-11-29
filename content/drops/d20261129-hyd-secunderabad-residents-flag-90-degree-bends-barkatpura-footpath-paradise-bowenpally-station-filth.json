@@ -1,0 +1,149 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-56",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "roads & civic",
+ "hook": "Secunderabad readers flag *4* danger spots, from blind bends to closed footpaths",
+ "hook_b": "Secunderabad readers flag *4* danger spots, from blind bends to closed footpaths",
+ "tldr": "Residents wrote to Telangana Today about blind 90-degree turns, a gravel-covered footpath at Barkatpura, construction gridlock near Paradise and filth at Secunderabad station.",
+ "beats": {
+  "what": "Letters flag narrow 90-degree turns at Adikmet, Jamia Osmania, Naamalagundu, Warasiguda, Boudhnagar and Lalithanagar where vehicles must stop and reverse.",
+  "why": "Insufficient road width at the bends; flyover work and excavated earth on the Paradise-Bowenpally stretch narrow the road outside the HMWSSB office.",
+  "care": "Residents asked for one-way routes, traffic police at the bends, peak-hour constables near Paradise and cleaning of the Barkatpura footpath."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🚧",
+    "label": "Narrow roads, flyover work"
+   }
+  ],
+  "event": {
+   "icon": "📨",
+   "label": "Residents flag 4 danger spots"
+  },
+  "effects": [
+   {
+    "icon": "🚶",
+    "label": "Walkers pushed onto main road"
+   },
+   {
+    "icon": "🚶",
+    "label": "Gridlock near Paradise"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "At Barkatpura Main Road, loose gravel and dust in front of Telangana Yuvathi Mandali have made the footpath unusable, a reader wrote."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Which of these do you hit most on your Secunderabad commute?",
+   "opts": [
+    "Blind bends",
+    "Construction bottlenecks",
+    "Blocked footpaths",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Which of these fixes falls to GHMC and which to traffic police?",
+    "Would one-way routes at the bends shift jams to other lanes?"
+   ],
+   "facts": [
+    {
+     "big": "6",
+     "t": "Readers listed *6 localities* with sharp, narrow 90-degree turns in Secunderabad.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/residents-flag-civic-hazards"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "4 spots readers flagged",
+   "steps": [
+    {
+     "t": "Bends",
+     "e": "90-degree turns: Adikmet, Jamia Osmania, Naamalagundu, Warasiguda, Boudhnagar, Lalithanagar"
+    },
+    {
+     "t": "Barkatpura",
+     "e": "Gravel-covered footpath outside Telangana Yuvathi Mandali"
+    },
+    {
+     "t": "Paradise",
+     "e": "Flyover work narrows road towards Bowenpally"
+    },
+    {
+     "t": "Station",
+     "e": "Filth and closed footpath near Rathifile bus stand"
+    }
+   ],
+   "tone": "bad",
+   "verdict": "Pedestrians and drivers on these stretches face higher crash risk, residents say."
+  },
+  {
+   "t": "icons",
+   "n": 3,
+   "of": 4,
+   "icon": "🚶",
+   "d": "3 of 4",
+   "l": "Flagged spots where walkers are forced onto the road or vehicles squeeze past",
+   "tone": "bad",
+   "verdict": "Most complaints are about road space being lost."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "6",
+  "label": "localities with sharp 90-degree turns",
+  "motion": "drift",
+  "scene": [
+   "🚧",
+   "📨",
+   "🚶"
+  ]
+ },
+ "watch": "Whether GHMC or traffic police respond at the bends, Barkatpura footpath and Paradise-Bowenpally stretch.",
+ "thread": "hyd-secunderabad-residents-flag-90-degree-bends-barkatpura-footpath-paradise-bowenpally-station-filth",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "Secunderabad residents flag traffic hazards, unsafe footpaths and civic neglect",
+   "url": "https://telanganatoday.com/residents-flag-civic-hazards"
+  }
+ ],
+ "updated": 1795953403271,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/11/residents-flag-civic-hazards-9926910b.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "Secunderabad residents flag sharp *90-degree* bends where buses and trucks nearly collide",
+ "twist": "Near Secunderabad station, a closed footpath beside filth pushes rail and bus commuters onto the main road.",
+ "areas": [
+  "Secunderabad",
+  "Adikmet",
+  "Warasiguda",
+  "Lalithanagar",
+  "Barkatpura",
+  "Paradise",
+  "Bowenpally"
+ ],
+ "layer": "near"
+}
