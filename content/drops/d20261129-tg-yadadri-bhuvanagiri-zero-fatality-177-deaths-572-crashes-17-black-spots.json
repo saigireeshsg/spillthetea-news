@@ -1,0 +1,158 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-54",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "road safety",
+ "hook": "Yadadri Bhuvanagiri: *177 deaths* in 572 road crashes this year",
+ "hook_b": "Yadadri Bhuvanagiri: *177 deaths* in 572 road crashes this year",
+ "tldr": "Yadadri Bhuvanagiri police are targeting 17 accident black spots and stricter speed checks to become a Zero Fatality District.",
+ "beats": {
+  "what": "Police are focusing on 17 identified black spots, speed guns and highway infrastructure upgrades to cut deaths.",
+  "why": "Overspeeding accounts for nearly 90% of accidents in the district, officials said at a Collector-SP review.",
+  "care": "Enforcement is being stepped up in afternoon and evening hours on highways including NH-65 to Vijayawada and NH-163 to Warangal."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏎️",
+    "label": "Overspeeding on highways"
+   }
+  ],
+  "event": {
+   "icon": "🚨",
+   "label": "17 black spots targeted"
+  },
+  "effects": [
+   {
+    "icon": "🛣️",
+    "label": "Speed guns, 2-10 pm checks"
+   },
+   {
+    "icon": "🛣️",
+    "label": "Highway fixes at risky stretches"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "NH-65, the Hyderabad-Vijayawada highway, alone saw 115 accidents and 44 deaths till October."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "When you take the highway out of Hyderabad, what slows you down most?",
+   "opts": [
+    "Speed cameras/guns",
+    "Traffic",
+    "I just drive slow",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why do most crashes fall between 2 pm and 10 pm?",
+    "Will speed guns alone change driving on NH-65, or do the roads need redesign?"
+   ],
+   "facts": [
+    {
+     "big": "6,200",
+     "t": "Telangana saw about *22,000 accidents and 6,200 deaths* in 2025.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/22000-accidents-6200-deaths-in-2025-telangana-moves-to-rein-in-road-crisis-3438596/"
+    },
+    {
+     "big": "1,535",
+     "t": "National Highways in Telangana have *1,535 black spots*, Siasat reported.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/1535-black-spots-on-national-highways-in-telangana-highlight-road-safety-crisis-3447447/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "stack",
+   "l": "Where the 177 deaths happened (Jan-Oct)",
+   "parts": [
+    {
+     "l": "Non-NH roads",
+     "v": 80
+    },
+    {
+     "l": "NH-65 (Vijayawada)",
+     "v": 44
+    },
+    {
+     "l": "NH-163 (Warangal)",
+     "v": 31
+    },
+    {
+     "l": "NH-161AA",
+     "v": 13
+    },
+    {
+     "l": "NH-930 (Khammam)",
+     "v": 9
+    }
+   ],
+   "tone": "bad",
+   "verdict": "Highways account for more than half of the district's road deaths.",
+   "total": "177 deaths"
+  },
+  {
+   "t": "meter",
+   "l": "Crashes that were fatal",
+   "v": 177,
+   "max": 572,
+   "unit": "crashes",
+   "tone": "bad",
+   "verdict": "About 3 in 10 crashes in the district killed someone.",
+   "d": "177 of 572"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "~90%",
+  "label": "crashes due to overspeeding",
+  "motion": "drift",
+  "scene": [
+   "🏎️",
+   "🚨",
+   "🛣️"
+  ]
+ },
+ "learn": {
+  "t": "Black spot = a road stretch with repeated serious crashes, flagged for fixes."
+ },
+ "watch": "Whether deaths at the 17 black spots fall after the speed checks and road fixes.",
+ "thread": "tg-yadadri-bhuvanagiri-zero-fatality-177-deaths-572-crashes-17-black-spots",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Yadadri Bhuvanagiri targets to be Zero Fatality District, identifies 17 accident black spots",
+   "url": "https://www.thehindu.com/news/national/telangana/yadadri-bhuvanagiri-targets-to-be-zero-fatality-district-identifies-17-accident-black-spots/article71754961.ece"
+  }
+ ],
+ "updated": 1795936237258,
+ "img": {
+  "u": "https://th-i.thgim.com/public/news/national/telangana/3qphc0/article71754954.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2018.45.55.jpeg",
+  "c": "The Hindu"
+ },
+ "fact": "Yadadri Bhuvanagiri recorded *177 road deaths* in 572 crashes from January to October",
+ "twist": "Officials say overspeeding causes nearly 90% of the crashes, mostly between 2 pm and 10 pm.",
+ "areas": [
+  "Yadadri",
+  "Bhuvanagiri"
+ ],
+ "layer": "state"
+}

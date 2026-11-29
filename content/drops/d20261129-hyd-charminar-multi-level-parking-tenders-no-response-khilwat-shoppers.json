@@ -1,0 +1,149 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-55",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "parking",
+ "hook": "Charminar's parking complex tenders reportedly drew *no response*",
+ "hook_b": "Charminar's parking complex tenders reportedly drew *no response*",
+ "tldr": "Proposed multi-level parking at the Charminar bus depot and Khilwat Khazana Building is held up after tenders reportedly got no response, Siasat reports.",
+ "beats": {
+  "what": "The proposed multi-level parking complexes at the Charminar bus depot and Khilwat Khazana Building are held up.",
+  "why": "Tenders invited for the projects reportedly received no response, while shops and footfall around Charminar and Pathergatti keep growing.",
+  "care": "Shoppers say they park on narrow, congested lanes and worry about vehicle safety; traders say it keeps customers away."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🛍️",
+    "label": "Markets grew, parking didn't"
+   }
+  ],
+  "event": {
+   "icon": "🅿️",
+   "label": "Parking tenders get no bids"
+  },
+  "effects": [
+   {
+    "icon": "🚗",
+    "label": "Vehicles on narrow lanes"
+   },
+   {
+    "icon": "🚗",
+    "label": "Shoppers avoid Old City trips"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Traders also want parking near the Telangana High Court for visitors heading to Pathergatti, Moosa Bowli and Ghansi Bazaar."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Would a parking complex at Charminar depot change how often you shop there?",
+   "opts": [
+    "Yes, I'd go more",
+    "No change",
+    "I don't drive there",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why might bidders stay away from an Old City parking project?",
+    "Where could parking fit near Pathergatti, Moosa Bowli and Ghansi Bazaar?"
+   ],
+   "facts": [
+    {
+     "big": "7 yrs",
+     "t": "A Deccan Chronicle report said the Charminar parking project had been *delayed for 7 years*.",
+     "s": "Deccan Chronicle",
+     "u": "https://www.deccanchronicle.com/news/charminar-multi-level-parking-project-delayed-for-7-years-1862621"
+    },
+    {
+     "big": "2x",
+     "t": "An earlier fresh tender came after *no takers* the last two times, Deccan Chronicle reported.",
+     "s": "Deccan Chronicle",
+     "u": "https://www.deccanchronicle.com/southern-states/telangana/assembly-fresh-tender-for-multi-level-car-park-at-charminar-no-takers-the-last-two-times-1946486"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Where the parking plan stands",
+   "steps": [
+    {
+     "t": "Plan",
+     "e": "2 sites: Charminar bus depot, Khilwat Khazana"
+    },
+    {
+     "t": "Tenders",
+     "e": "Invited for both projects"
+    },
+    {
+     "t": "Response",
+     "e": "Reportedly none"
+    },
+    {
+     "t": "Now",
+     "e": "Both held up; cars on narrow lanes"
+    }
+   ],
+   "tone": "bad",
+   "verdict": "Stalled for now; shoppers and traders bear the parking crunch."
+  },
+  {
+   "t": "big",
+   "v": "2 sites",
+   "l": "parking complexes held up"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "2 sites",
+  "label": "parking complexes held up",
+  "motion": "drift",
+  "scene": [
+   "🛍️",
+   "🅿️",
+   "🚗"
+  ]
+ },
+ "watch": "Whether the parking tenders are re-floated or the plan for the two sites changes.",
+ "thread": "hyd-charminar-multi-level-parking-tenders-no-response-khilwat-shoppers",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Delay in Charminar's multi-level parking project hits shoppers",
+   "url": "https://www.siasat.com/delay-in-charminars-multi-level-parking-project-hits-shoppers-3589576/"
+  }
+ ],
+ "updated": 1795936237257,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/11/Charminar-parking.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Charminar's planned multi-level parking is stuck after tenders reportedly drew *no response*",
+ "twist": "A second parking complex, planned at the Khilwat Khazana Building premises, is held up too.",
+ "areas": [
+  "Charminar",
+  "Pathergatti",
+  "Gulzar Houz",
+  "Laad Bazaar",
+  "Old City"
+ ],
+ "layer": "near"
+}
