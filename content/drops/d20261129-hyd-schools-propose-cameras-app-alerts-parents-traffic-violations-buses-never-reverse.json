@@ -1,0 +1,145 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-80",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "traffic",
+ "hook": "Schools want cameras to catch *parents* breaking traffic rules",
+ "hook_b": "Schools want cameras to catch *parents* breaking traffic rules",
+ "tldr": "At a road safety panel, schools suggested cameras at gates, AI to flag illegal parking and app alerts telling parents when their vehicle broke rules.",
+ "beats": {
+  "what": "School representatives proposed camera monitoring outside campuses and sharing footage with authorities for enforcement.",
+  "why": "Parents parking near gates and U-turns slow buses and force risky manoeuvres, participants said.",
+  "care": "The panel also said school buses should never reverse near campuses because children may be standing behind them."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏫",
+    "label": "Parents parking at school gates"
+   }
+  ],
+  "event": {
+   "icon": "📷",
+   "label": "Schools propose cameras"
+  },
+  "effects": [
+   {
+    "icon": "🚸",
+    "label": "App alerts to parents"
+   },
+   {
+    "icon": "🚸",
+    "label": "Staggered school timings"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "DCP Ritiraj called for schools in the same locality to coordinate start and dispersal timings."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should schools tell parents when their car breaks traffic rules at the gate?",
+   "opts": [
+    "Yes, via the school app",
+    "Only police should act",
+    "Just stagger timings",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Who should own school-gate traffic: police, schools or parents?",
+    "Would staggered timings work for families with kids in two schools?"
+   ],
+   "facts": [
+    {
+     "big": "93",
+     "t": "*93 schools* registered for the Cyberabad Moves road summit, along with 27 colleges and 62 RWAs.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/cyberabad-moves-summit-to-focus-on-traffic-congestion-public-transport-and-urban-mobility/article71743745.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Ideas on the table",
+   "steps": [
+    {
+     "t": "1",
+     "e": "Cameras outside campuses, footage to police"
+    },
+    {
+     "t": "2",
+     "e": "AI flags vehicles in no-parking zones"
+    },
+    {
+     "t": "3",
+     "e": "School app alerts parents of violations"
+    },
+    {
+     "t": "4",
+     "e": "Buses never reverse near gates"
+    },
+    {
+     "t": "5",
+     "e": "Nearby schools stagger timings"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Proposals only; some schools expect pushback from parents."
+  },
+  {
+   "t": "big",
+   "v": "0",
+   "l": "times a school bus should reverse"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "0",
+  "label": "times a school bus should reverse",
+  "motion": "drift",
+  "scene": [
+   "🏫",
+   "📷",
+   "🚸"
+  ]
+ },
+ "watch": "Whether police or schools adopt any of the proposals, and if timings are staggered by locality.",
+ "thread": "hyd-schools-propose-cameras-app-alerts-parents-traffic-violations-buses-never-reverse",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Hyderabad schools propose camera monitoring to catch traffic violators outside campuses",
+   "url": "https://www.thehindu.com/news/national/telangana/hyderabad-schools-propose-camera-monitoring-to-catch-traffic-violators-outside-campuses/article71754659.ece"
+  }
+ ],
+ "updated": 1795913883032,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://th-i.thgim.com/public/news/national/telangana/5140ht/article71754650.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2018.45.56.jpeg",
+  "c": "The Hindu"
+ },
+ "fact": "Hyderabad schools propose cameras and app alerts to catch *parents* breaking traffic rules",
+ "twist": "Panellists said school jams come not from buses alone but from parents blocking U-turns and parking anywhere.",
+ "areas": [
+  "Cyberabad",
+  "Gachibowli",
+  "Madhapur"
+ ],
+ "layer": "city"
+}

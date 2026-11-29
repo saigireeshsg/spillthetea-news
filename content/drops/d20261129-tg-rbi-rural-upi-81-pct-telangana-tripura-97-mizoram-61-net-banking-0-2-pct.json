@@ -1,0 +1,150 @@
+{
+ "cat": "money",
+ "lead": "money",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-70",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "money",
+ "hook": "*81%* of rural Telangana phone users pay by UPI",
+ "hook_b": "*81%* of rural Telangana phone users pay by UPI",
+ "tldr": "An RBI report on rural finances (Jan-Mar 2025 data) says 81% of mobile users above 15 in rural Telangana pay via UPI, while 98% of villages have mobile access.",
+ "beats": {
+  "what": "RBI's report 'Local Finances and Capacity Building in Rural India' found 81% of rural Telangana mobile users over 15 use UPI.",
+  "why": "Telangana sits in the middle: Tripura is highest at 97.2% and Mizoram lowest at 61%.",
+  "care": "Rural families mostly shop online for non-food items (76.6%); only 4.8% buy food online."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "📱",
+    "label": "Phones reach 98% of villages"
+   }
+  ],
+  "event": {
+   "icon": "💸",
+   "label": "UPI becomes default"
+  },
+  "effects": [
+   {
+    "icon": "🛒",
+    "label": "Net banking barely used"
+   },
+   {
+    "icon": "🛒",
+    "label": "Online shopping grows"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The figures cover January to March 2025, Sakshi reports."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What still keeps some villagers off UPI?",
+   "opts": [
+    "Fear of fraud",
+    "Weak network",
+    "Shops prefer cash",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Does more UPI in villages mean more exposure to payment fraud?",
+    "Why is online food buying still so rare in rural homes?"
+   ],
+   "facts": [
+    {
+     "big": "18.9%",
+     "t": "*18.9%* of rural users use both UPI and net banking.",
+     "s": "Sakshi",
+     "u": "https://www.sakshi.com/telugu-news/telangana/upi-top-payment-mode-81-percent-rural-telangana-2973072"
+    },
+    {
+     "big": "98%",
+     "t": "*98%* of Telangana's villages now have mobile phone access.",
+     "s": "Sakshi",
+     "u": "https://www.sakshi.com/telugu-news/telangana/upi-top-payment-mode-81-percent-rural-telangana-2973072"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "meter",
+   "l": "Rural phone users (15+) paying via UPI",
+   "v": 81,
+   "max": 100,
+   "unit": "%",
+   "tone": "neutral",
+   "verdict": "Most rural users pay digitally; about 1 in 5 still don't.",
+   "d": "81%"
+  },
+  {
+   "t": "stack",
+   "l": "How rural Telangana families shop online",
+   "tone": "neutral",
+   "verdict": "Online buying is mostly non-food; groceries stay offline.",
+   "total": "100%",
+   "parts": [
+    {
+     "l": "Non-food only",
+     "v": 76.6
+    },
+    {
+     "l": "Both",
+     "v": 18.7
+    },
+    {
+     "l": "Food only",
+     "v": 4.8
+    }
+   ]
+  },
+  {
+   "t": "big",
+   "v": "81%",
+   "l": "rural UPI use, Telangana"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#2b0f0f",
+   "#c0392b"
+  ],
+  "big": "81%",
+  "label": "rural UPI use, Telangana",
+  "motion": "drift",
+  "scene": [
+   "📱",
+   "💸",
+   "🛒"
+  ]
+ },
+ "watch": "Whether the next RBI survey shows rural Telangana closing the gap with top states.",
+ "thread": "tg-rbi-rural-upi-81-pct-telangana-tripura-97-mizoram-61-net-banking-0-2-pct",
+ "sources": [
+  {
+   "name": "Sakshi",
+   "title": "యూపీఐ పల్లె సై",
+   "url": "https://www.sakshi.com/telugu-news/telangana/upi-top-payment-mode-81-percent-rural-telangana-2973072"
+  }
+ ],
+ "updated": 1795913883032,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://www.sakshi.com/article_images/2026/11/29/UPI.jpg",
+  "c": "Sakshi"
+ },
+ "fact": "*81%* of rural Telangana's phone users aged 15+ now pay through UPI, RBI says",
+ "twist": "Only *0.2%* of rural users rely on net banking alone; Tripura leads UPI use at 97.2%.",
+ "areas": [],
+ "layer": "state"
+}

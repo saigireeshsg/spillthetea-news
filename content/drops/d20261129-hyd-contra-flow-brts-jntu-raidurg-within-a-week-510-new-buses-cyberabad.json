@@ -1,0 +1,136 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-90",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "traffic",
+ "hook": "Buses may soon run against traffic from *JNTU to Raidurg*",
+ "hook_b": "Buses may soon run against traffic from *JNTU to Raidurg*",
+ "tldr": "A contra-flow Bus Rapid Transit System between JNTU and Raidurg is set to roll out within a week so buses can skip peak-hour jams.",
+ "beats": {
+  "what": "Officials said a contra-flow BRTS between JNTU and Raidurg will be implemented within a week.",
+  "why": "It lets buses bypass peak-hour traffic and link better to KPHB, HITEC City and Raidurg Metro stations.",
+  "care": "TGSRTC plans 450 AC buses and 60 mini-buses for Cyberabad, plus exclusive services for IT employees."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🚦",
+    "label": "Peak-hour jams in IT corridor"
+   }
+  ],
+  "event": {
+   "icon": "🚌",
+   "label": "Contra-flow bus lane"
+  },
+  "effects": [
+   {
+    "icon": "🏢",
+    "label": "Faster buses to HITEC City"
+   },
+   {
+    "icon": "🏢",
+    "label": "Better Metro links"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The announcement came at Cyberabad Moves 2026 at T-Hub, Raidurg."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Would a faster bus on JNTU-Raidurg make you leave the bike or cab?",
+   "opts": [
+    "Yes, I'd switch",
+    "Only with AC buses",
+    "No, I'd still drive",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will cars and bikes on the same road adjust to buses coming the other way?",
+    "Will contra-flow lanes spread to other corridors if this works?"
+   ],
+   "facts": [
+    {
+     "big": "74%",
+     "t": "*74%* of Telangana citizens depend on personal two-wheelers, the Cyberabad CP said at the summit.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/cyberabad-moves-summit-to-focus-on-traffic-congestion-public-transport-and-urban-mobility/article71743745.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "stack",
+   "l": "510 new Cyberabad buses (2 years)",
+   "tone": "good",
+   "verdict": "More buses for IT corridor commuters if the plan is delivered.",
+   "total": "510 buses",
+   "parts": [
+    {
+     "l": "AC buses",
+     "v": 450
+    },
+    {
+     "l": "Mini-buses",
+     "v": 60
+    }
+   ]
+  },
+  {
+   "t": "big",
+   "v": "510",
+   "l": "new buses for Cyberabad"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "510",
+  "label": "new buses for Cyberabad",
+  "motion": "drift",
+  "scene": [
+   "🚦",
+   "🚌",
+   "🏢"
+  ]
+ },
+ "watch": "The exact start date and which stretch of road the contra-flow lane uses.",
+ "thread": "hyd-contra-flow-brts-jntu-raidurg-within-a-week-510-new-buses-cyberabad",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Contra-flow Bus Rapid Transit System to be rolled out in Cyberabad within a week",
+   "url": "https://www.thehindu.com/news/national/telangana/contra-flow-bus-rapid-transit-system-to-be-rolled-out-in-cyberabad-within-a-week/article71754812.ece"
+  }
+ ],
+ "updated": 1795913883031,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://th-i.thgim.com/public/news/national/telangana/s1i0hb/article71754807.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-27%20at%2020.10.42.jpeg",
+  "c": "The Hindu"
+ },
+ "fact": "A contra-flow bus lane from *JNTU to Raidurg* could start within a week",
+ "twist": "TGSRTC also plans *510 more buses* for Cyberabad over two years, 450 of them air-conditioned.",
+ "areas": [
+  "JNTU",
+  "KPHB",
+  "HITEC City",
+  "Raidurg",
+  "Kukatpally"
+ ],
+ "layer": "near"
+}

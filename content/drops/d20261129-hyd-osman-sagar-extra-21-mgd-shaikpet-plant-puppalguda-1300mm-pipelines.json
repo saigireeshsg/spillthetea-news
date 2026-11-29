@@ -1,0 +1,160 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-92",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "water",
+ "hook": "Water board wants *21 MGD* more from Osman Sagar",
+ "hook_b": "Water board wants *21 MGD* more from Osman Sagar",
+ "tldr": "HMWSSB plans an extra 21 MGD from Osman Sagar (Gandipet), a new 21-MGD treatment plant at Shaikpet filter beds and two big pipelines along a proposed 120-ft road.",
+ "beats": {
+  "what": "HMWSSB will draw an additional 21 MGD from Osman Sagar and treat it at a new 21-MGD plant at the Shaikpet filter beds.",
+  "why": "The city's drinking water demand is growing, and the board said the water will go to areas near the plant.",
+  "care": "Two pipelines of 1,200 mm and 1,300 mm are planned from MGIT to the Puppalguda reservoir complex, replacing old lines."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🚰",
+    "label": "Rising city water demand"
+   }
+  ],
+  "event": {
+   "icon": "🏞️",
+   "label": "Extra Osman Sagar draw"
+  },
+  "effects": [
+   {
+    "icon": "🔧",
+    "label": "New Shaikpet plant"
+   },
+   {
+    "icon": "🔧",
+    "label": "10-km pipeline design"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "MD K Ashok Reddy walked about 6 km from MGIT to Puppalguda on Saturday to check the pipeline route."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What should the water board get right first on this plan?",
+   "opts": [
+    "Avoid digging up roads",
+    "Finish it fast",
+    "Fair supply to nearby areas",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How much water can Osman Sagar spare in a drought year?",
+    "Which colonies will the Shaikpet plant actually serve?"
+   ],
+   "facts": [
+    {
+     "big": "8 months",
+     "t": "The CM asked Telangana to use water carefully for the *next 8 months* because of El Nino.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/el-nino-use-water-carefully-for-8-months-says-telangana-cm-3588722/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Daily draw from Osman Sagar",
+   "a": {
+    "v": 22.5,
+    "d": "20-25 MGD",
+    "l": "Now"
+   },
+   "b": {
+    "v": 43.5,
+    "d": "41-46 MGD",
+    "l": "With plan"
+   },
+   "goodIfUp": true,
+   "tone": "neutral",
+   "verdict": "More water for nearby areas; the reservoir is drawn harder during a dry year."
+  },
+  {
+   "t": "timeline",
+   "l": "What happens next",
+   "steps": [
+    {
+     "t": "Nov 28",
+     "e": "MD walks 6 km MGIT to Puppalguda route"
+    },
+    {
+     "t": "Next",
+     "e": "Design for a 10-km pipeline stretch"
+    },
+    {
+     "t": "Then",
+     "e": "Map poles, trees, houses, rail and road crossings"
+    },
+    {
+     "t": "Later",
+     "e": "1,200 mm + 1,300 mm lines along a 120-ft road"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Planning stage; no completion date given."
+  },
+  {
+   "t": "big",
+   "v": "+21 MGD",
+   "l": "extra from Osman Sagar"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "+21 MGD",
+  "label": "extra from Osman Sagar",
+  "motion": "drift",
+  "scene": [
+   "🚰",
+   "🏞️",
+   "🔧"
+  ]
+ },
+ "watch": "Whether the 10-km pipeline design avoids road digging, and when land and forest clearances come through.",
+ "thread": "hyd-osman-sagar-extra-21-mgd-shaikpet-plant-puppalguda-1300mm-pipelines",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Hyderabad to draw 21 MGD more water from Osman Sagar amid shortage",
+   "url": "https://www.siasat.com/hyderabad-to-draw-21-mgd-more-water-from-osman-sagar-amid-shortage-3589398/"
+  }
+ ],
+ "updated": 1795913883031,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/11/Osman-Sagar-HMWSSB-inspection.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Hyderabad's water board plans to pull *21 MGD* more from Osman Sagar",
+ "twist": "The board already draws *20-25 MGD* from Osman Sagar, so the plan roughly doubles it.",
+ "areas": [
+  "Gandipet",
+  "Shaikpet",
+  "Puppalguda",
+  "Kokapet",
+  "Narsingi"
+ ],
+ "layer": "near"
+}

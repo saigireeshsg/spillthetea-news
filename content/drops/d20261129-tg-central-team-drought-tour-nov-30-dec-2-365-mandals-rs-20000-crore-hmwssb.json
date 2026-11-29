@@ -1,0 +1,165 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-88",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "drought",
+ "hook": "Central team checks Telangana's drought from *Nov 30*",
+ "hook_b": "Central team checks Telangana's drought from *Nov 30*",
+ "tldr": "An inter-ministerial team led by Union agriculture joint secretary Franklin L Khobung will tour Telangana from Nov 30 to Dec 2 to assess crop losses and water shortages.",
+ "beats": {
+  "what": "The central team will assess crop losses, drinking water, fodder and livelihoods across drought-hit districts from Nov 30 to Dec 2.",
+  "why": "Telangana declared 365 mandals drought-affected and sought more than ₹20,000 crore in central aid.",
+  "care": "One team will check Singur, Sri Ram Sagar and drinking water supply in the HMWSSB area on Dec 2."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌵",
+    "label": "17% rainfall deficit, El Nino"
+   }
+  ],
+  "event": {
+   "icon": "🧑‍💼",
+   "label": "Central team tour"
+  },
+  "effects": [
+   {
+    "icon": "🚰",
+    "label": "Aid decision for ₹20,000 cr+ ask"
+   },
+   {
+    "icon": "🚰",
+    "label": "Hyderabad water check Dec 2"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Both teams meet the chief secretary at the secretariat at 11 am on Nov 30."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Where should drought aid go first?",
+   "opts": [
+    "Farmers' crop losses",
+    "City drinking water",
+    "Fodder and livestock",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will the Centre weigh city drinking water against crop losses?",
+    "What happens to reservoirs if summer arrives before aid?"
+   ],
+   "facts": [
+    {
+     "big": "179.63 TMC",
+     "t": "Major and medium reservoirs held *179.63 TMC* against a 585 TMC capacity when drought was declared.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/telangana-declares-365-mandals-drought-hit-initiates-relief-3565610/"
+    },
+    {
+     "big": "-18%",
+     "t": "Paddy area fell *18%*, from 69.19 lakh acres to 57 lakh acres.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/telangana-declares-365-mandals-drought-hit-initiates-relief-3565610/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Central team schedule",
+   "steps": [
+    {
+     "t": "Nov 30",
+     "e": "Briefing 11 am; Nalgonda; Singur Project"
+    },
+    {
+     "t": "Dec 1",
+     "e": "Sangareddy, Rangareddy, Vikarabad; Sri Ram Sagar"
+    },
+    {
+     "t": "Dec 2",
+     "e": "Yadadri; Hyderabad water supply; debriefing"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Three-day visit; aid amount depends on its report."
+  },
+  {
+   "t": "compare",
+   "l": "Telangana rainfall, Jun 1-Sep 30",
+   "a": {
+    "v": 740.6,
+    "d": "740.6 mm",
+    "l": "Normal"
+   },
+   "b": {
+    "v": 615.5,
+    "d": "615.5 mm",
+    "l": "2026"
+   },
+   "goodIfUp": true,
+   "tone": "bad",
+   "verdict": "17% below normal, hurting farmers and water supply."
+  },
+  {
+   "t": "big",
+   "v": "365",
+   "l": "drought-hit mandals"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "365",
+  "label": "drought-hit mandals",
+  "motion": "drift",
+  "scene": [
+   "🌵",
+   "🧑‍💼",
+   "🚰"
+  ]
+ },
+ "watch": "The team's debriefing at the secretariat on Dec 2 and how much aid the Centre releases.",
+ "thread": "tg-central-team-drought-tour-nov-30-dec-2-365-mandals-rs-20000-crore-hmwssb",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Central team to assess Telangana drought from Nov 30",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/central-team-to-assess-telangana-drought-from-nov-30/articleshow/136252593.cms"
+  },
+  {
+   "name": "Siasat",
+   "title": "Telangana declares 365 mandals drought-hit, initiates relief",
+   "url": "https://www.siasat.com/telangana-declares-365-mandals-drought-hit-initiates-relief-3565610/"
+  }
+ ],
+ "updated": 1795913883032,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/10/Untitled-design-2026-10-19T175857.409.jpg",
+  "c": "Siasat"
+ },
+ "fact": "A central team tours drought-hit Telangana from *Nov 30*, including Hyderabad's water supply",
+ "twist": "Telangana has asked the Centre for *more than ₹20,000 crore* after declaring 365 mandals drought-hit.",
+ "areas": [
+  "Sangareddy",
+  "Rangareddy",
+  "Medchal"
+ ],
+ "layer": "state"
+}

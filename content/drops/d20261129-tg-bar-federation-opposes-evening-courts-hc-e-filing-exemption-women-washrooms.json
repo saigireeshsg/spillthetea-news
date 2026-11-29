@@ -1,0 +1,137 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-74",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "courts",
+ "hook": "Telangana lawyers push back on *evening courts*",
+ "hook_b": "Telangana lawyers push back on *evening courts*",
+ "tldr": "The Federation of Bar Associations for Telangana urged Acting Chief Justice P Sam Koshy to drop a proposal for evening courts.",
+ "beats": {
+  "what": "A delegation led by federation president Goli Viplav Reddy submitted a representation to the Acting Chief Justice on Saturday.",
+  "why": "It said longer court hours would burden advocates, especially women lawyers, senior advocates and those with family duties.",
+  "care": "It also flagged staff, litigants, transport, security and infrastructure problems, and sought exemption from mandatory e-filing for routine and urgent petitions."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "⚖️",
+    "label": "Plan for extended court hours"
+   }
+  ],
+  "event": {
+   "icon": "🌆",
+   "label": "Bar federation objects"
+  },
+  "effects": [
+   {
+    "icon": "🚻",
+    "label": "Burden on lawyers, staff"
+   },
+   {
+    "icon": "🚻",
+    "label": "Demand for better facilities"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Bar associations across districts opposed the move, the federation said."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Evening courts: what matters most?",
+   "opts": [
+    "Faster justice for litigants",
+    "Lawyers' and staff working hours",
+    "Fix court facilities first",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Would evening courts help people who can't miss a workday to attend a hearing?",
+    "Do filling judge vacancies and extending hours solve the same problem?"
+   ],
+   "facts": [
+    {
+     "big": "4 asks",
+     "t": "Besides dropping the plan, the federation wants *vacant judicial posts filled* and district courts modernised.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/bar-federation-opposes-evening-courts-urges-hc-to-drop-plan/articleshow/136249095.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "What the federation asked for",
+   "steps": [
+    {
+     "t": "1",
+     "e": "Drop the evening courts proposal"
+    },
+    {
+     "t": "2",
+     "e": "Clean toilets, women's washrooms, drinking water"
+    },
+    {
+     "t": "3",
+     "e": "Exemption from mandatory e-filing for urgent petitions"
+    },
+    {
+     "t": "4",
+     "e": "Fill vacant judicial officer posts"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Lawyers' demands; the High Court has not responded yet."
+  },
+  {
+   "t": "big",
+   "v": "Evening courts",
+   "l": "proposal opposed"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "Evening courts",
+  "label": "proposal opposed",
+  "motion": "drift",
+  "scene": [
+   "⚖️",
+   "🌆",
+   "🚻"
+  ]
+ },
+ "watch": "Whether the High Court drops, changes or goes ahead with the evening courts plan.",
+ "thread": "tg-bar-federation-opposes-evening-courts-hc-e-filing-exemption-women-washrooms",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Bar federation opposes evening courts, urges HC to drop plan",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/bar-federation-opposes-evening-courts-urges-hc-to-drop-plan/articleshow/136249095.cms"
+  }
+ ],
+ "updated": 1795913883032,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136249094,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "Telangana's bar federation asks the High Court to drop the *evening courts* plan",
+ "twist": "The same letter asks for basics many district courts lack: clean toilets, women's washrooms and drinking water.",
+ "areas": [],
+ "layer": "state"
+}

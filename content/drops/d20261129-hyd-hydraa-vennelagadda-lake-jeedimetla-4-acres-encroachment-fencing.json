@@ -1,0 +1,129 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-29",
+ "sort": "2026-11-29-86",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "lakes",
+ "hook": "HYDRAA finds *4 acres* of encroachment inside a Jeedimetla lake",
+ "hook_b": "HYDRAA finds *4 acres* of encroachment inside a Jeedimetla lake",
+ "tldr": "HYDRAA removed precast walls and sheds inside the 38-acre Vennelagadda lake's Full Tank Level and fenced the vulnerable stretches.",
+ "beats": {
+  "what": "HYDRAA removed walls and sheds built inside Vennelagadda lake's Full Tank Level and put up fencing on Saturday.",
+  "why": "Locals complained through HYDRAA Prajavani that people were dumping soil and building rooms inside the lake.",
+  "care": "Fencing now runs along the vulnerable parts of the 38-acre lake to stop fresh encroachment."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏞️",
+    "label": "Soil dumping, rooms in lake"
+   }
+  ],
+  "event": {
+   "icon": "🚜",
+   "label": "HYDRAA clears FTL"
+  },
+  "effects": [
+   {
+    "icon": "🧱",
+    "label": "Walls and sheds removed"
+   },
+   {
+    "icon": "🧱",
+    "label": "Fencing along boundary"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Inspection found precast walls and sheds inside the FTL, the agency said."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What should happen after a lake is cleared?",
+   "opts": [
+    "Regular checks by HYDRAA",
+    "Local residents keep watch",
+    "Penalties for encroachers",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Who checks lake boundaries once the fencing is up?",
+    "How many other Quthbullapur lakes have FTL complaints?"
+   ],
+   "facts": [
+    {
+     "big": "₹70 cr",
+     "t": "Days earlier HYDRAA fenced Khajaguda park land worth *₹70 crore*.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hydraa-protects-park-land-worth-rs-70-crore-in-khajaguda-3586885/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "meter",
+   "l": "Share of the 38-acre lake encroached",
+   "v": 4,
+   "max": 38,
+   "unit": "acres",
+   "tone": "bad",
+   "verdict": "About a tenth of the lake had been taken over before the clearance.",
+   "d": "~4 of 38 acres"
+  },
+  {
+   "t": "big",
+   "v": "~4 acres",
+   "l": "encroached of 38"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "~4 acres",
+  "label": "encroached of 38",
+  "motion": "drift",
+  "scene": [
+   "🏞️",
+   "🚜",
+   "🧱"
+  ]
+ },
+ "learn": {
+  "t": "FTL = Full Tank Level, the lake's boundary when it is full; building inside it is not allowed."
+ },
+ "watch": "Whether the fenced stretches hold and the lake's FTL is surveyed fully.",
+ "thread": "hyd-hydraa-vennelagadda-lake-jeedimetla-4-acres-encroachment-fencing",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "HYDRAA removes encroachments from Vennelagadda lake in Jeedimetla",
+   "url": "https://www.siasat.com/hydraa-removes-encroachments-from-vennelagadda-lake-in-jeedimetla-3589380/"
+  }
+ ],
+ "updated": 1795913883032,
+ "city": "Hyderabad",
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/11/HYDRAA-64.jpg",
+  "c": "Siasat"
+ },
+ "fact": "HYDRAA cleared encroachments across nearly *4 acres* of Jeedimetla's Vennelagadda lake",
+ "twist": "It began with locals' complaints to HYDRAA Prajavani about soil dumping and rooms built inside the lake.",
+ "areas": [
+  "Jeedimetla",
+  "Quthbullapur"
+ ],
+ "layer": "near"
+}
