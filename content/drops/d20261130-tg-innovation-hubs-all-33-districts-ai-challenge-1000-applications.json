@@ -1,0 +1,127 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-66",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "tech",
+ "hook": "T-Hub-style hubs planned for all *33 districts*",
+ "hook_b": "T-Hub-style hubs planned for all *33 districts*",
+ "tldr": "IT Minister D. Sridhar Babu said the state will set up incubation and prototyping hubs in every district so rural talent can build products.",
+ "beats": {
+  "what": "The hubs will be modelled on T-Hub and T-Works, the minister said at The Hindu Huddle.",
+  "why": "He said access to innovation and prototyping facilities should not be confined to urban areas.",
+  "care": "Students and founders outside Hyderabad may get prototyping labs closer to home."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "💡",
+    "label": "Innovation labs concentrated in Hyderabad"
+   }
+  ],
+  "event": {
+   "icon": "🏭",
+   "label": "District hub plan announced"
+  },
+  "effects": [
+   {
+    "icon": "🎓",
+    "label": "Rural students get prototyping access"
+   },
+   {
+    "icon": "🎓",
+    "label": "Reskilling via Young India Skills University"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "A rural prototyping hub in Manthani has already drawn thousands of school students, the minister said."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Would a prototyping lab in your district get you building something?",
+   "opts": [
+    "Yes",
+    "Maybe",
+    "No",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Will district hubs keep young innovators in their towns, or still feed Hyderabad?",
+    "Who will regulate deepfakes and data privacy as AI use grows?"
+   ],
+   "facts": [
+    {
+     "big": "18",
+     "t": "The state's AI challenge listed *18 problem statements*, including a needle-free anaemia test.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/telangana-to-set-up-incubation-and-innovation-hubs-in-all-33-districts-sridhar-babu/article71758367.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "AI innovation challenge applications",
+   "a": {
+    "v": 200,
+    "d": "~200",
+    "l": "Expected"
+   },
+   "b": {
+    "v": 1000,
+    "d": "1,000+",
+    "l": "Received"
+   },
+   "goodIfUp": true,
+   "tone": "good",
+   "verdict": "Five times the expected entries for the state's AI problem statements."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "33",
+  "label": "districts to get hubs",
+  "motion": "drift",
+  "scene": [
+   "💡",
+   "🏭",
+   "🎓"
+  ]
+ },
+ "watch": "When the first district hubs open and where.",
+ "thread": "tg-innovation-hubs-all-33-districts-ai-challenge-1000-applications",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Telangana to set up incubation and innovation hubs in all 33 districts: Sridhar Babu",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-to-set-up-incubation-and-innovation-hubs-in-all-33-districts-sridhar-babu/article71758367.ece"
+  }
+ ],
+ "updated": 1796000233443,
+ "img": {
+  "u": "https://th-i.thgim.com/public/incoming/9dqnf8/article71758409.ece/alternates/LANDSCAPE_1200/_DSC0411.JPG",
+  "c": "The Hindu"
+ },
+ "fact": "Telangana plans T-Hub-style innovation hubs in all *33 districts*",
+ "twist": "A state AI innovation challenge drew over 1,000 applications when officials expected about 200.",
+ "areas": [
+  "Manthani",
+  "Telangana"
+ ],
+ "layer": "state"
+}

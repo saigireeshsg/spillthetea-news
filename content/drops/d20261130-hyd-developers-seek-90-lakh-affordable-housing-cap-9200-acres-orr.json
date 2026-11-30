@@ -1,0 +1,139 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-70",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "housing",
+ "hook": "Developers want 'affordable' homes to go up to *₹90 lakh*",
+ "hook_b": "Developers want 'affordable' homes to go up to *₹90 lakh*",
+ "tldr": "At The Hindu Huddle, Hyderabad developers asked the state for affordable-housing incentives, including a higher price cap and waived land conversion charges.",
+ "beats": {
+  "what": "CREDAI Hyderabad and NAREDCO Telangana leaders sought a cap rise from ₹45 lakh to ₹90 lakh under PMAY and a land conversion fee waiver.",
+  "why": "They said rising land prices, construction costs and statutory charges make affordable projects hard without government support.",
+  "care": "If adopted, more mid-priced homes in the city could qualify for affordable-housing benefits."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏗️",
+    "label": "Land and construction costs rising"
+   }
+  ],
+  "event": {
+   "icon": "🏠",
+   "label": "Cap hike, fee waiver sought"
+  },
+  "effects": [
+   {
+    "icon": "📍",
+    "label": "Pricier homes could qualify as affordable"
+   },
+   {
+    "icon": "📍",
+    "label": "Industrial land inside ORR eyed for housing"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Developers also proposed a Rajasthan-style land-sharing model: built-up space for the government in return for land."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should a ₹90 lakh home count as 'affordable' in Hyderabad?",
+   "opts": [
+    "Yes",
+    "No",
+    "Depends on the area",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "What counts as 'affordable' when prices vary so much between Hyderabad localities?",
+    "Who would live on industrial land inside the ORR if factories move out to the RRR?"
+   ],
+   "facts": [
+    {
+     "big": "9,200",
+     "t": "About *9,200 acres* of industrial land inside the ORR is proposed for conversion under the HILT policy.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/cities/Hyderabad/developers-seek-90-lakh-affordable-housing-cap-waiver-of-land-conversion-charges/article71757576.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Affordable-housing price cap (PMAY)",
+   "a": {
+    "v": 45,
+    "d": "₹45 lakh",
+    "l": "Now"
+   },
+   "b": {
+    "v": 90,
+    "d": "₹90 lakh",
+    "l": "Developers' ask"
+   },
+   "tone": "neutral",
+   "verdict": "A proposal from developers; buyers of mid-priced homes could gain, the scheme's reach would widen."
+  },
+  {
+   "t": "meter",
+   "l": "Share of a home's sale value going to taxes and charges",
+   "v": 35,
+   "max": 100,
+   "unit": "%",
+   "d": "~35%",
+   "tone": "bad",
+   "verdict": "Buyers and developers pay about a third of the price in levies, per NAREDCO Telangana."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "₹90L",
+  "label": "cap developers want",
+  "motion": "drift",
+  "scene": [
+   "🏗️",
+   "🏠",
+   "📍"
+  ]
+ },
+ "learn": {
+  "t": "PMAY = Pradhan Mantri Awas Yojana, the Centre's affordable-housing scheme."
+ },
+ "watch": "Whether the state or Centre responds to the cap and fee-waiver proposals.",
+ "thread": "hyd-developers-seek-90-lakh-affordable-housing-cap-9200-acres-orr",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Developers seek ₹90-lakh affordable housing cap, waiver of land conversion charges",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/developers-seek-90-lakh-affordable-housing-cap-waiver-of-land-conversion-charges/article71757576.ece"
+  }
+ ],
+ "updated": 1796000233442,
+ "img": {
+  "u": "https://th-i.thgim.com/public/incoming/cxe1f9/article71757895.ece/alternates/LANDSCAPE_1200/_DSC0270.JPG",
+  "c": "The Hindu"
+ },
+ "fact": "Hyderabad developers want the affordable-home price cap doubled to *₹90 lakh*",
+ "twist": "NAREDCO Telangana's president says nearly 35% of a home's sale value goes to government taxes and charges.",
+ "areas": [
+  "Hyderabad",
+  "Future City"
+ ],
+ "layer": "city"
+}

@@ -1,0 +1,133 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-62",
+ "order": 1,
+ "heat": 2,
+ "readSecs": 30,
+ "topic": "jobs",
+ "hook": "Germany may need *5 lakh* workers a year, minister says",
+ "hook_b": "Germany may need *5 lakh* workers a year, minister says",
+ "tldr": "Labour Minister Vivek Venkataswamy said Telangana is training youth for blue-collar jobs at home and abroad as AI threatens white-collar work.",
+ "beats": {
+  "what": "The state is upgrading ITIs into Advanced Technical Centres and using Telangana Overseas Manpower Company to find jobs abroad.",
+  "why": "He said AI threatens white-collar jobs, while ageing countries need skilled workers.",
+  "care": "Young people from ITIs and polytechnics could see new local and overseas job routes in the next one to two years, he said."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🤖",
+    "label": "AI pressure on white-collar jobs"
+   }
+  ],
+  "event": {
+   "icon": "🛠️",
+   "label": "Blue-collar skilling push"
+  },
+  "effects": [
+   {
+    "icon": "✈️",
+    "label": "ITIs upgraded to technical centres"
+   },
+   {
+    "icon": "✈️",
+    "label": "Overseas job tie-ups via TOMCOM"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "He cited one estimate that the potential in Germany alone is 5 lakh jobs a year."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Would you take a skilled blue-collar job abroad, like in Germany?",
+   "opts": [
+    "Yes",
+    "Maybe",
+    "No",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Which overseas jobs need which skills, and who pays for training?",
+    "Can ITI upgrades keep pace with what AI changes in factories?"
+   ],
+   "facts": [
+    {
+     "big": "65",
+     "t": "Telangana has modernised *65 ITIs* with Advanced Technology Centres, IT Minister Sridhar Babu said.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/telangana-to-set-up-incubation-and-innovation-hubs-in-all-33-districts-sridhar-babu/article71758367.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "The skilling plan, as the minister described it",
+   "steps": [
+    {
+     "t": "Now",
+     "e": "ITIs upgraded to Advanced Technical Centres"
+    },
+    {
+     "t": "Now",
+     "e": "Vacant faculty posts being filled"
+    },
+    {
+     "t": "Abroad",
+     "e": "TOMCOM sourcing overseas jobs"
+    },
+    {
+     "t": "1-2 years",
+     "e": "Minister expects ATC job outcomes"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Results are expected over the next one to two years."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "5 lakh",
+  "label": "jobs a year in Germany (estimate)",
+  "motion": "drift",
+  "scene": [
+   "🤖",
+   "🛠️",
+   "✈️"
+  ]
+ },
+ "watch": "Whether ATC trainees land jobs within the one-to-two-year window the minister gave.",
+ "thread": "tg-germany-5-lakh-worker-gap-blue-collar-skills-atc",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Creating more blue collared jobs a focus amid AI rise: Labour Minister Vivek Venkataswamy",
+   "url": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece"
+  }
+ ],
+ "updated": 1796000233443,
+ "img": {
+  "u": "https://th-i.thgim.com/public/incoming/4uf4i4/article71758700.ece/alternates/LANDSCAPE_1200/_DSC0664.JPG",
+  "c": "The Hindu"
+ },
+ "fact": "Telangana eyes an estimated *5 lakh-a-year* worker gap in Germany for its youth",
+ "twist": "The state is also filling skill-institute faculty posts that have lain vacant for years.",
+ "areas": [
+  "Telangana"
+ ],
+ "layer": "state"
+}
