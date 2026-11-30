@@ -1,0 +1,154 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-60",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "politics",
+ "hook": "Telangana lawmakers face nearly *300* pending cases",
+ "hook_b": "Telangana lawmakers face nearly *300* pending cases",
+ "tldr": "The Telangana High Court asked the state government for a detailed report on pending cases and non-bailable warrants against elected representatives, per Siasat.",
+ "beats": {
+  "what": "Most cases (228) are before the Hyderabad sessions judge court; 27 are before the CBI court.",
+  "why": "The jump came around the 2023 assembly polls and May 2024 Lok Sabha polls. A senior MLA alleged police book cases when representatives protest; no response from police is reported.",
+  "care": "Pending cases mean warrants, summons and trials hanging over sitting and former lawmakers across parties."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🗳️",
+    "label": "Cases filed around 2023-24 elections"
+   }
+  ],
+  "event": {
+   "icon": "⚖️",
+   "label": "HC seeks detailed report"
+  },
+  "effects": [
+   {
+    "icon": "📂",
+    "label": "228 in Hyderabad sessions court"
+   },
+   {
+    "icon": "📂",
+    "label": "20 leaders face NBWs"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Cases rose to 202 by December 2023 and 263 by June 2024, per data with the High Court as of September 15, 2026."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What should happen with cases against lawmakers?",
+   "opts": [
+    "Fast-track courts to clear them",
+    "Drop protest-related cases",
+    "Same pace as any other case",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How many of these cases came from protests versus other charges?",
+    "How long does a case against a lawmaker take to reach trial?"
+   ],
+   "facts": [
+    {
+     "big": "20",
+     "t": "*20* political leaders face non-bailable warrants.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/nearly-300-cases-pending-against-telangana-mlas-mlcs-and-mps-3590012/"
+    },
+    {
+     "big": "228",
+     "t": "*228* cases are in the Hyderabad sessions judge court alone.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/nearly-300-cases-pending-against-telangana-mlas-mlcs-and-mps-3590012/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "trend",
+   "l": "Pending cases against Telangana lawmakers",
+   "pts": [
+    [
+     "Oct 23",
+     71
+    ],
+    [
+     "Dec 23",
+     202
+    ],
+    [
+     "Jun 24",
+     263
+    ],
+    [
+     "Now",
+     300
+    ]
+   ],
+   "unit": "",
+   "goodIfUp": false,
+   "tone": "bad",
+   "verdict": "The backlog has grown about 4x since 2023 (latest is 'nearly 300')."
+  },
+  {
+   "t": "meter",
+   "l": "Cases in the Hyderabad sessions judge court",
+   "v": 228,
+   "max": 300,
+   "unit": "",
+   "d": "228 of ~300",
+   "tone": "neutral",
+   "verdict": "Most pending cases sit in one Hyderabad court; 27 more are before the CBI court."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "~300",
+  "label": "pending cases",
+  "motion": "drift",
+  "scene": [
+   "🗳️",
+   "⚖️",
+   "📂"
+  ]
+ },
+ "learn": {
+  "t": "NBW = non-bailable warrant: a court order to arrest and produce a person, who can't get bail from police."
+ },
+ "watch": "The state government's report to the High Court.",
+ "thread": "tg-nearly-300-cases-pending-mlas-mlcs-mps-20-nbws-high-court-report",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Nearly 300 cases pending against Telangana MLAs, MLCs and MPs",
+   "url": "https://www.siasat.com/nearly-300-cases-pending-against-telangana-mlas-mlcs-and-mps-3590012/"
+  }
+ ],
+ "updated": 1796022636088,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/03/Untitled-design-2026-03-17T095013.299.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Telangana MLAs, MLCs and MPs face nearly *300* cases; 20 have non-bailable warrants",
+ "twist": "In October 2023 there were only 71 such cases, per High Court data.",
+ "layer": "state",
+ "areas": [
+  "Hyderabad"
+ ]
+}

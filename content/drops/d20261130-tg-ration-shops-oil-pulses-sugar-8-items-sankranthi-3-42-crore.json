@@ -1,0 +1,147 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-66",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "ration",
+ "hook": "Ration shops could sell *8* groceries from Sankranthi",
+ "hook_b": "Ration shops could sell *8* groceries from Sankranthi",
+ "tldr": "Civil supplies minister Uttam Kumar Reddy confirmed officials were told to plan a subsidised grocery basket for ration shops, per Siasat citing The Times of India.",
+ "beats": {
+  "what": "The proposed list: edible oil, pulses, sugar, chilli powder, salt, turmeric, wheat flour and tamarind, on top of fine rice. Some may come in a first phase.",
+  "why": "The government says grocery prices are climbing and El Niño could hit farm output; it follows raids on stockpiling at hubs like Begum Bazaar.",
+  "care": "Ration-card families could buy more staples at fair price shops if the cabinet approves the plan."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "📈",
+    "label": "Grocery prices up, El Niño fears"
+   }
+  ],
+  "event": {
+   "icon": "🛒",
+   "label": "Grocery basket plan ordered"
+  },
+  "effects": [
+   {
+    "icon": "🍚",
+    "label": "Cabinet must approve first"
+   },
+   {
+    "icon": "🍚",
+    "label": "Ration families may get more staples"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Officials must first say how much stock is needed, how much each person gets and what it costs the state; then it goes to cabinet."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should ration shops sell groceries beyond rice?",
+   "opts": [
+    "Yes, add all 8 items",
+    "Only a few essentials",
+    "Keep it to rice",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How would the state pay for eight extra items for 3.42 crore beneficiaries?",
+    "Which items would come in the first phase?"
+   ],
+   "facts": [
+    {
+     "big": "2.38L t",
+     "t": "Telangana needs about *2.38 lakh tonnes* of rice a month for PDS, welfare and mid-day meals.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/telangana-oil-pulses-sugar-may-join-ration-shop-rice-from-jan-3589954/"
+    },
+    {
+     "big": "1 yr",
+     "t": "The minister said fine-rice buffer stocks cover *a year* of PDS supply.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/telangana-oil-pulses-sugar-may-join-ration-shop-rice-from-jan-3589954/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Ration grocery basket: the steps",
+   "steps": [
+    {
+     "t": "Nov 26",
+     "e": "CM, minister discuss wider ration basket"
+    },
+    {
+     "t": "Nov 30",
+     "e": "Officials told to submit detailed plan"
+    },
+    {
+     "t": "Next",
+     "e": "Cabinet approval"
+    },
+    {
+     "t": "Jan",
+     "e": "Target: Sankranthi rollout"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "A plan in the works; nothing is approved yet."
+  },
+  {
+   "t": "big",
+   "v": "3.42 cr",
+   "l": "PDS beneficiaries in Telangana",
+   "tone": "neutral",
+   "verdict": "The number of people a food security plan would cover, per sources cited by Siasat."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "8",
+  "label": "grocery items proposed",
+  "motion": "drift",
+  "scene": [
+   "📈",
+   "🛒",
+   "🍚"
+  ]
+ },
+ "watch": "Officials' report on stock, quantity per person and cost, then a cabinet decision before Sankranthi.",
+ "thread": "tg-ration-basket-wheat-flour-dal-sugar-6-kg-rice-drought",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Oil, pulses, sugar could soon be sold at Telangana ration shops",
+   "url": "https://www.siasat.com/telangana-oil-pulses-sugar-may-join-ration-shop-rice-from-jan-3589954/"
+  }
+ ],
+ "updated": 1796022636087,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2025/02/New-ration-cards-in-Telangana.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Telangana ration shops could stock oil, pulses and sugar from *Sankranthi* in January",
+ "twist": "The undivided state once sold nine items at ration shops under 'Amma Hastham'; Telangana later dropped it.",
+ "layer": "state",
+ "areas": [
+  "Begum Bazaar",
+  "Hyderabad"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "cat": "tech",
+ "lead": "tech",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-64",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "tech",
+ "hook": "Hyderabad now has India's *No. 2* data centre pipeline",
+ "hook_b": "Hyderabad now has India's *No. 2* data centre pipeline",
+ "tldr": "A Knight Frank India study of seven markets says Hyderabad's planned data centres rose from 11 in 2025 to 15 in Q3 2026, per Siasat.",
+ "beats": {
+  "what": "Hyderabad holds 18.8% of the 80 facilities being developed across seven markets. Mumbai leads with 34.",
+  "why": "Over 93% of the city's planned centres are large, above 50 MW, per the study.",
+  "care": "Data centres need land, power and water; more of them is a growing slice of the city's tech build-out."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "💾",
+    "label": "Demand for large facilities"
+   }
+  ],
+  "event": {
+   "icon": "🏢",
+   "label": "Pipeline up from 11 to 15"
+  },
+  "effects": [
+   {
+    "icon": "⚡",
+    "label": "Hyderabad 2nd after Mumbai"
+   },
+   {
+    "icon": "⚡",
+    "label": "8 projects above 100 MW"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Across all seven markets, the pipeline grew 14.3%, from 70 to 80 facilities; Hyderabad's grew 36.4%."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "How do you feel about more big data centres around Hyderabad?",
+   "opts": [
+    "Good for jobs and investment",
+    "Worried about power and water use",
+    "Both, depends on where",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Where will the power for eight 100 MW+ facilities come from?",
+    "How many jobs does a large data centre create once built?"
+   ],
+   "facts": [
+    {
+     "big": "4 → 8",
+     "t": "100 MW+ data centres planned in Hyderabad doubled from *4 to 8* in a year.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hyderabad-has-indias-second-largest-data-centre-pipeline-3589953/"
+    },
+    {
+     "big": "14.3%",
+     "t": "The seven-city pipeline grew *14.3%*; Hyderabad's grew 36.4%.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hyderabad-has-indias-second-largest-data-centre-pipeline-3589953/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Data centres planned in Hyderabad",
+   "a": {
+    "v": 11,
+    "d": "11",
+    "l": "2025"
+   },
+   "b": {
+    "v": 15,
+    "d": "15",
+    "l": "Q3 2026"
+   },
+   "tone": "neutral",
+   "verdict": "More investment in the city; the facilities also draw heavy power."
+  },
+  {
+   "t": "meter",
+   "l": "Hyderabad's share of 80 facilities across 7 markets",
+   "v": 18.8,
+   "max": 100,
+   "unit": "%",
+   "d": "18.8%",
+   "tone": "neutral",
+   "verdict": "Second only to Mumbai (34 facilities)."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#1a1030",
+   "#6a3fb5"
+  ],
+  "big": "15",
+  "label": "data centres planned",
+  "motion": "drift",
+  "scene": [
+   "💾",
+   "🏢",
+   "⚡"
+  ]
+ },
+ "learn": {
+  "t": "MW = megawatt, the power a data centre is built to draw; it is how their size is measured."
+ },
+ "watch": "Whether more 100 MW+ projects are announced in the next Knight Frank update.",
+ "thread": "hyd-data-centre-pipeline-15-facilities-second-largest-knight-frank",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Hyderabad has India's second-largest data centre pipeline",
+   "url": "https://www.siasat.com/hyderabad-has-indias-second-largest-data-centre-pipeline-3589953/"
+  }
+ ],
+ "updated": 1796022636088,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/10/data-centre.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Hyderabad has *15* data centres planned, India's second-biggest pipeline",
+ "twist": "Facilities above 100 MW in the city doubled in a year, from 4 to 8.",
+ "layer": "city",
+ "areas": [
+  "Hyderabad"
+ ]
+}

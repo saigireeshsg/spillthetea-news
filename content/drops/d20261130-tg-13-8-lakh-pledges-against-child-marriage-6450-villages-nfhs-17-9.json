@@ -1,0 +1,152 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-11-30",
+ "sort": "2026-11-30-62",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "society",
+ "hook": "*13.8 lakh* in Telangana pledge against child marriage",
+ "hook_b": "*13.8 lakh* in Telangana pledge against child marriage",
+ "tldr": "Child rights group Just Rights for Children (JRC) says the pledges came during campaigns marking the first International Day for the Elimination of Child, Early and Forced Marriage on November 27, per The Hindu.",
+ "beats": {
+  "what": "16,571 women leaders ran torchlight processions, candle marches and pledge events across the state.",
+  "why": "It is part of a national drive, Bal Vivah Mukt Bharat, aiming to end child marriage by 2030; over five crore people took part nationally.",
+  "care": "Telangana's rate is now below the national figure of 20.1%, per NFHS-6 as reported."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🕯️",
+    "label": "National drive to end child marriage by 2030"
+   }
+  ],
+  "event": {
+   "icon": "✋",
+   "label": "Pledges in 6,450 villages"
+  },
+  "effects": [
+   {
+    "icon": "📉",
+    "label": "Rate down to 17.9% (NFHS-6)"
+   },
+   {
+    "icon": "📉",
+    "label": "Still above zero target"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "JRC says it helped prevent 28,356 child marriages in Telangana in three years; it also claims a further 10% fall in 2026 but gave no method, The Hindu notes."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What moves the needle most on child marriage?",
+   "opts": [
+    "Keeping girls in school",
+    "Strict enforcement",
+    "Village awareness drives",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Which districts still have the highest rates?",
+    "Do pledges translate into fewer marriages, and how would we know?"
+   ],
+   "facts": [
+    {
+     "big": "28,356",
+     "t": "JRC says it helped prevent *28,356* child marriages in Telangana in three years.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/telangana-records-138-lakh-pledges-against-child-marriage-across-6450-villages/article71759943.ece"
+    },
+    {
+     "big": "5.6 pts",
+     "t": "Telangana's rate fell *5.6 percentage points* between NFHS-5 and NFHS-6.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/national/telangana/telangana-records-138-lakh-pledges-against-child-marriage-across-6450-villages/article71759943.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Women 20-24 married before 18, Telangana",
+   "a": {
+    "v": 23.5,
+    "d": "23.5%",
+    "l": "2019-21"
+   },
+   "b": {
+    "v": 17.9,
+    "d": "17.9%",
+    "l": "2023-24"
+   },
+   "goodIfUp": false,
+   "tone": "good",
+   "verdict": "Fewer girls married as children, per NFHS-6."
+  },
+  {
+   "t": "compare",
+   "l": "Same measure, all India",
+   "a": {
+    "v": 23.3,
+    "d": "23.3%",
+    "l": "2019-21"
+   },
+   "b": {
+    "v": 20.1,
+    "d": "20.1%",
+    "l": "2023-24"
+   },
+   "goodIfUp": false,
+   "tone": "good",
+   "verdict": "National rate fell less than Telangana's."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "13.8L",
+  "label": "pledges in Telangana",
+  "motion": "drift",
+  "scene": [
+   "🕯️",
+   "✋",
+   "📉"
+  ]
+ },
+ "learn": {
+  "t": "NFHS = National Family Health Survey, the government's large household health survey."
+ },
+ "watch": "The next NFHS round and whether the 2030 target date holds.",
+ "thread": "tg-13-8-lakh-pledges-against-child-marriage-6450-villages-nfhs-17-9",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Telangana records 13.8 lakh pledges against child marriage across 6,450 villages",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-records-138-lakh-pledges-against-child-marriage-across-6450-villages/article71759943.ece"
+  }
+ ],
+ "updated": 1796022636088,
+ "img": {
+  "u": "https://th-i.thgim.com/public/incoming/w192ak/article71760056.ece/alternates/LANDSCAPE_1200/SIKAR-RAJASTHAN-CHILD%20MARRIAGE%2045.JPG",
+  "c": "The Hindu"
+ },
+ "fact": "*13.8 lakh* people in 6,450 Telangana villages pledged to oppose child marriage",
+ "twist": "NFHS-6: 17.9% of Telangana women aged 20-24 married before 18, down from 23.5%.",
+ "layer": "state",
+ "areas": [
+  "Telangana"
+ ]
+}
