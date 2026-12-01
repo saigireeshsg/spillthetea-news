@@ -1,0 +1,173 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-75",
+ "order": 1,
+ "heat": 5,
+ "readSecs": 30,
+ "topic": "politics",
+ "hook": "Hyderabad metro region may jump from *29 to 51* Assembly seats",
+ "hook_b": "Hyderabad metro region may jump from *29 to 51* Assembly seats",
+ "tldr": "If delimitation uses the 2011 Census and adds 50% seats, Telangana could go from 119 to 179-182 Assembly seats, and 22 of about 60 new seats may fall in the Core Urban Region, The Times of India reports.",
+ "beats": {
+  "what": "Hyderabad district may go from 15 to 20 seats, Rangareddy from 8 to 13 and Medchal-Malkajgiri from 5 to 13. Three to four Lok Sabha seats may be added in the metro region.",
+  "why": "The Delimitation Bill, likely to be cleared by Parliament, redraws seats on population, and the city's outskirts grew fastest.",
+  "care": "Your constituency, MLA and polling booth could change. New seats could include Gachibowli, Miyapur, Banjara Hills, Kapra and Boduppal."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🗳️",
+    "label": "Seats redrawn on 2011 Census"
+   }
+  ],
+  "event": {
+   "icon": "🗺️",
+   "label": "Metro region gets more seats"
+  },
+  "effects": [
+   {
+    "icon": "🏙️",
+    "label": "New constituencies in outskirts"
+   },
+   {
+    "icon": "🏙️",
+    "label": "Malkajgiri LS gets split"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Political observers named possible new seats like Banjara Hills, Gachibowli, Miyapur, Himayatnagar, Shamshabad, Chandanagar, Narsingi, Bachupally, Kapra, Boduppal, Keesara and Balanagar; final names depend on mapping."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Do you know which Assembly seat you vote in?",
+   "opts": [
+    "Yes",
+    "No",
+    "Not registered yet",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Will new seats follow where people live now, or where they lived in 2011?",
+    "How will women's reservation change which new seats go to whom?"
+   ],
+   "facts": [
+    {
+     "big": "37 lakh+",
+     "t": "Malkajgiri has an electorate of *over 37 lakh*, the largest Lok Sabha seat in India.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/telanganas-core-urban-region-area-likely-to-get-more-assembly-seats-after-delimitation/articleshow/136306639.cms"
+    },
+    {
+     "big": "60",
+     "t": "Proposed 33% women's reservation may set aside *60 Assembly and 9 Lok Sabha* seats in Telangana.",
+     "s": "Hyderabad Mail",
+     "u": "https://hyderabadmail.com/telangana-delimitation-assembly-lok-sabha-seat-increase/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "bars",
+   "card": {
+    "title": "Assembly seats now vs likely after delimitation",
+    "items": [
+     {
+      "label": "Hyderabad district: 15 → 20",
+      "value": 20,
+      "display": "20"
+     },
+     {
+      "label": "Rangareddy: 8 → 13",
+      "value": 13,
+      "display": "13"
+     },
+     {
+      "label": "Medchal-Malkajgiri: 5 → 13",
+      "value": 13,
+      "display": "13"
+     }
+    ]
+   },
+   "tone": "neutral",
+   "verdict": "Outskirts gain the most; who benefits depends on the final map."
+  },
+  {
+   "t": "compare",
+   "l": "Telangana Assembly seats",
+   "tone": "neutral",
+   "verdict": "More seats statewide; 22 of the new ones may be in the Core Urban Region.",
+   "a": {
+    "v": 119,
+    "d": "119",
+    "l": "Now"
+   },
+   "b": {
+    "v": 179,
+    "d": "179-182",
+    "l": "Likely"
+   }
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "29 → 51",
+  "label": "Assembly seats, Hyderabad metro region",
+  "motion": "drift",
+  "scene": [
+   "🗳️",
+   "🗺️",
+   "🏙️"
+  ]
+ },
+ "learn": {
+  "t": "CURE = Core Urban Region, the dense Hyderabad area inside the Outer Ring Road."
+ },
+ "watch": "Whether Parliament clears the Delimitation Bill, then the draft map naming the new seats.",
+ "thread": "hyd-delimitation-metro-29-to-51-assembly-seats-cure-22-new",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Telangana's Core Urban Region Area likely to get more assembly seats after delimitation",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/telanganas-core-urban-region-area-likely-to-get-more-assembly-seats-after-delimitation/articleshow/136306639.cms"
+  },
+  {
+   "name": "Hyderabad Mail",
+   "title": "Centre begins constituency delimitation using 2011 Census",
+   "url": "https://hyderabadmail.com/telangana-delimitation-assembly-lok-sabha-seat-increase/"
+  }
+ ],
+ "updated": 1796109070576,
+ "img": {
+  "u": "https://hyderabadmail.com/wp-content/uploads/2026/03/india-1.jpg",
+  "c": "Hyderabad Mail"
+ },
+ "fact": "Hyderabad's metro region could go from *29 to 51* Assembly seats after delimitation",
+ "twist": "Malkajgiri, India's biggest Lok Sabha seat with over 37 lakh voters, is set to lose that tag.",
+ "layer": "city",
+ "areas": [
+  "Gachibowli",
+  "Miyapur",
+  "Banjara Hills",
+  "Kapra",
+  "Boduppal",
+  "Shamshabad",
+  "Narsingi",
+  "Bachupally",
+  "Malkajgiri",
+  "Serilingampally"
+ ]
+}

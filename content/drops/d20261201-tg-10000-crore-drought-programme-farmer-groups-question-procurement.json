@@ -1,0 +1,155 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-68",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "farmers",
+ "hook": "Farmer groups question Telangana's *₹10,000 crore* drought plan",
+ "hook_b": "Farmer groups question Telangana's *₹10,000 crore* drought plan",
+ "tldr": "Farmers' organisations doubt the state's ₹10,000 crore El Niño drought programme, citing pending paddy and cotton procurement and delayed bonus payments, Telangana Today reports.",
+ "beats": {
+  "what": "Civil Supplies Minister N. Uttam Kumar Reddy announced works worth ₹2,000 crore a month for five months from Sankranti: water harvesting, tank and canal repair, Polam Bata field roads and village infrastructure.",
+  "why": "The state expects El Niño-linked drought. Farmer groups say Vanakalam stocks are still unsold in places and earlier bonus payments came 6-8 months late.",
+  "care": "Drought and procurement delays can push up rice and vegetable prices in the city."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌵",
+    "label": "El Niño drought threat"
+   }
+  ],
+  "event": {
+   "icon": "💧",
+   "label": "₹10,000 cr drought works"
+  },
+  "effects": [
+   {
+    "icon": "🌾",
+    "label": "Farmers flag unsold crops"
+   },
+   {
+    "icon": "🌾",
+    "label": "Rice prices to watch"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Telangana Rythu Sangham alleged procurement is being delayed and the ₹500 bonus may go unpaid; farmers also asked why Rythu Bima insurance has not been renewed."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What should come first for farmers right now?",
+   "opts": [
+    "Faster crop buying",
+    "Drought works",
+    "Insurance renewal",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will drought works be tracked month by month?",
+    "Who buys the crop if state procurement is slow?"
+   ],
+   "facts": [
+    {
+     "big": "65 LMT",
+     "t": "The state announced procurement of *65 lakh metric tonnes* of paddy.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/farmers-organisations-question-rs-10-000-crore-drought-mitigation-programme"
+    },
+    {
+     "big": "6-8 mo",
+     "t": "Bonus for the previous season was delayed by *six to eight months* for many farmers, per Telangana Rythu Sangham.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/farmers-organisations-question-rs-10-000-crore-drought-mitigation-programme"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "How the drought plan is meant to roll out",
+   "steps": [
+    {
+     "t": "Now",
+     "e": "Vanakalam paddy, cotton still being bought"
+    },
+    {
+     "t": "After Sankranti",
+     "e": "Works begin, ₹2,000 cr a month"
+    },
+    {
+     "t": "5 months",
+     "e": "₹10,000 cr total"
+    },
+    {
+     "t": "Yasangi",
+     "e": "Winter crop sowing uncertain"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Money is planned; farmer groups question delivery."
+  },
+  {
+   "t": "compare",
+   "l": "State money announced for farmers",
+   "tone": "neutral",
+   "verdict": "Paddy buying outlay is nearly twice the drought plan.",
+   "a": {
+    "v": 10000,
+    "d": "₹10,000 cr",
+    "l": "Drought works"
+   },
+   "b": {
+    "v": 18000,
+    "d": "~₹18,000 cr",
+    "l": "Paddy buying"
+   }
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "₹10,000 cr",
+  "label": "Drought mitigation plan",
+  "motion": "drift",
+  "scene": [
+   "🌵",
+   "💧",
+   "🌾"
+  ]
+ },
+ "watch": "Whether pending paddy is bought and the bonus paid before works start after Sankranti.",
+ "thread": "tg-10000-crore-drought-programme-farmer-groups-question-procurement",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "Farmers' organisations question Rs 10,000 crore drought mitigation programme",
+   "url": "https://telanganatoday.com/farmers-organisations-question-rs-10-000-crore-drought-mitigation-programme"
+  }
+ ],
+ "updated": 1796109070577,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/12/farmers-organisations-question-rs-10-000-crore-drought-mitigation-programme-6cc3f6f0.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "Telangana's *₹10,000 crore* drought plan faces questions from farmer groups",
+ "twist": "The state has announced it will buy 65 lakh tonnes of paddy for nearly ₹18,000 crore, almost twice the drought plan.",
+ "layer": "state",
+ "areas": [
+  "Hyderabad"
+ ]
+}

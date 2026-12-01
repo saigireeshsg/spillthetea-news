@@ -1,0 +1,192 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-72",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "weather",
+ "hook": "Hyderabad's coldest night this winter: *10.2°C* in Ibrahimpatnam",
+ "hook_b": "Hyderabad's coldest night this winter: *10.2°C* in Ibrahimpatnam",
+ "tldr": "Monday night was the season's coldest in Hyderabad, with most areas below 15°C. The cold is expected to ease from Wednesday, December 2, and IMD forecasts haze, Siasat reports.",
+ "beats": {
+  "what": "Moula Ali recorded 10.8°C, HCU Serilingampally 11.1°C, Patancheru 11.2°C, Rajendranagar 11.4°C and Gachibowli 12.7°C.",
+  "why": "A cold spell has gripped Telangana; weather blogger T Balaji (Telangana Weatherman) expects it to end on Wednesday.",
+  "care": "Early commutes and morning walks are the coldest; haze may cut visibility."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌬️",
+    "label": "Cold spell over Telangana"
+   }
+  ],
+  "event": {
+   "icon": "🥶",
+   "label": "Season's coldest night"
+  },
+  "effects": [
+   {
+    "icon": "🌫️",
+    "label": "Most areas below 15°C"
+   },
+   {
+    "icon": "🌫️",
+    "label": "Haze forecast next"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The cold wave may ease from Wednesday while IMD forecasts hazy conditions in the city."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "How are you handling the cold mornings?",
+   "opts": [
+    "Jacket on, all good",
+    "Skipping morning plans",
+    "Barely notice it",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why do outer areas like Ibrahimpatnam run colder than the core city?",
+    "Will haze affect air quality readings this week?"
+   ],
+   "facts": [
+    {
+     "big": "14.1°C",
+     "t": "Even inner areas like Ziaguda and Qutbullapur fell to *14.1°C*.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hyderabad-cold-wave-may-ease-after-coldest-night-imd-forecasts-haze-3590744/"
+    },
+    {
+     "big": "0",
+     "t": "IMD Hyderabad issued *no* cold wave warning despite the dip.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hyderabad-cold-wave-may-ease-after-coldest-night-imd-forecasts-haze-3590744/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "bars",
+   "card": {
+    "title": "Lowest minimums Monday night (°C)",
+    "items": [
+     {
+      "label": "Ibrahimpatnam",
+      "value": 10.2,
+      "display": "10.2°"
+     },
+     {
+      "label": "Moula Ali",
+      "value": 10.8,
+      "display": "10.8°"
+     },
+     {
+      "label": "HCU Serilingampally",
+      "value": 11.1,
+      "display": "11.1°"
+     },
+     {
+      "label": "Patancheru",
+      "value": 11.2,
+      "display": "11.2°"
+     },
+     {
+      "label": "Rajendranagar",
+      "value": 11.4,
+      "display": "11.4°"
+     },
+     {
+      "label": "Gachibowli",
+      "value": 12.7,
+      "display": "12.7°"
+     },
+     {
+      "label": "West Marredpally",
+      "value": 13.4,
+      "display": "13.4°"
+     }
+    ]
+   },
+   "tone": "neutral",
+   "verdict": "Outer and western areas ran coldest."
+  },
+  {
+   "t": "timeline",
+   "l": "Cold spell outlook",
+   "steps": [
+    {
+     "t": "Mon night",
+     "e": "Season's coldest, 10.2°C"
+    },
+    {
+     "t": "Tue",
+     "e": "Most areas still under 15°C"
+    },
+    {
+     "t": "Wed, Dec 2",
+     "e": "Cold expected to ease"
+    },
+    {
+     "t": "Next",
+     "e": "IMD forecasts haze"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Short cold spell, haze to follow."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "10.2°C",
+  "label": "Ibrahimpatnam, coldest reading",
+  "motion": "drift",
+  "scene": [
+   "🌬️",
+   "🥶",
+   "🌫️"
+  ]
+ },
+ "watch": "Whether temperatures climb from Wednesday as forecast, and how thick the haze gets.",
+ "thread": "hyd-coldest-night-10-2c-ibrahimpatnam-cold-wave-may-ease",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Hyderabad cold wave may ease after coldest night; IMD forecasts haze",
+   "url": "https://www.siasat.com/hyderabad-cold-wave-may-ease-after-coldest-night-imd-forecasts-haze-3590744/"
+  }
+ ],
+ "updated": 1796109070577,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2025/12/winter-telangana-dec19.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Ibrahimpatnam hit *10.2°C*, Hyderabad's coldest night of this winter so far",
+ "twist": "IMD Hyderabad has not issued any cold wave warning, even with most areas under 15°C.",
+ "layer": "near",
+ "areas": [
+  "Ibrahimpatnam",
+  "Moula Ali",
+  "Serilingampally",
+  "Patancheru",
+  "Rajendranagar",
+  "BHEL",
+  "Gachibowli",
+  "Marredpally",
+  "Qutbullapur"
+ ]
+}
