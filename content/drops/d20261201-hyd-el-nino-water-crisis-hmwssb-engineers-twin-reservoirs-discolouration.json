@@ -1,0 +1,141 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-80",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "water",
+ "hook": "HMWSSB asks senior engineers for fixes before an *El Niño* water squeeze",
+ "hook_b": "HMWSSB asks senior engineers for fixes before an *El Niño* water squeeze",
+ "tldr": "HMWSSB MD K. Ashok Reddy asked the Senior Engineers' Forum for technical fixes to an anticipated El Niño drinking water crisis in and around Hyderabad, The Hindu reports.",
+ "beats": {
+  "what": "At a session in Khairatabad on Nov 30, engineers discussed reservoir storage, groundwater recharge, cutting supply losses and climate-proofing the network.",
+  "why": "El Niño years tend to bring weaker rain, and the board expects pressure on supply to Hyderabad and surrounding municipalities.",
+  "care": "If supply tightens, tanker demand and shorter supply hours are what households usually feel first."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌡️",
+    "label": "El Niño risk to rainfall"
+   }
+  ],
+  "event": {
+   "icon": "💧",
+   "label": "HMWSSB seeks engineers' fixes"
+  },
+  "effects": [
+   {
+    "icon": "🚰",
+    "label": "Supply plans for city and suburbs"
+   },
+   {
+    "icon": "🚰",
+    "label": "Study of reservoir discolouration"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The Forum said it will prioritise the twin-reservoir discolouration problem and send technical recommendations."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What should HMWSSB fix first?",
+   "opts": [
+    "Cut leaks and supply losses",
+    "Groundwater recharge",
+    "Clean up twin reservoirs",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How much of Hyderabad's supply still depends on the twin reservoirs?",
+    "What would an El Niño summer mean for tanker bookings?"
+   ],
+   "facts": [
+    {
+     "big": "Feb",
+     "t": "Discolouration in Himayat Sagar and Osman Sagar water recurs *every year*, mostly in February.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/cities/Hyderabad/suggest-solutions-to-looming-drinking-water-crisis-discoloration-in-twin-reservoirs-hmwssb-md-urges-senior-engineers/article71764812.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Where the water plan stands",
+   "steps": [
+    {
+     "t": "Nov 30",
+     "e": "Brainstorm on El Niño impact"
+    },
+    {
+     "t": "Next",
+     "e": "Forum studies reservoir discolouration"
+    },
+    {
+     "t": "Then",
+     "e": "Engineering proposals to HMWSSB"
+    },
+    {
+     "t": "Feb",
+     "e": "Usual discolouration season"
+    }
+   ],
+   "tone": "bad",
+   "verdict": "A supply squeeze is expected; fixes are still at the proposal stage."
+  },
+  {
+   "t": "big",
+   "v": "El Niño",
+   "l": "Expected water squeeze"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "El Niño",
+  "label": "Expected water squeeze",
+  "motion": "drift",
+  "scene": [
+   "🌡️",
+   "💧",
+   "🚰"
+  ]
+ },
+ "watch": "Whether the Forum's recommendations lead to summer supply changes or a study on the twin reservoirs.",
+ "thread": "hyd-el-nino-water-crisis-hmwssb-engineers-twin-reservoirs-discolouration",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Suggest solutions to looming drinking water crisis, discoloration in twin reservoirs: HMWSSB MD urges senior engineers",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/suggest-solutions-to-looming-drinking-water-crisis-discoloration-in-twin-reservoirs-hmwssb-md-urges-senior-engineers/article71764812.ece"
+  }
+ ],
+ "updated": 1796126194355,
+ "img": {
+  "u": "https://th-i.thgim.com/public/news/cities/Hyderabad/53k23h/article71764790.ece/alternates/LANDSCAPE_1200/Senior%20Engineers%20Forum.jpeg",
+  "c": "The Hindu"
+ },
+ "fact": "HMWSSB is bracing for an *El Niño* drinking water crunch in Hyderabad",
+ "twist": "Water from Himayat Sagar and Osman Sagar turns discoloured every year, mostly in February, and the cause is still unstudied.",
+ "layer": "city",
+ "areas": [
+  "Khairatabad",
+  "Himayat Sagar",
+  "Osman Sagar",
+  "Gandipet"
+ ]
+}

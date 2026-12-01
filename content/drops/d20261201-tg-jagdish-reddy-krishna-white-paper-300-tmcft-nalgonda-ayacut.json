@@ -1,0 +1,140 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-66",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "water",
+ "hook": "BRS asks where *300 TMCft* of Krishna inflow went",
+ "hook_b": "BRS asks where *300 TMCft* of Krishna inflow went",
+ "tldr": "Former minister G. Jagadish Reddy asked the State to publish a white paper on Krishna water, including Telangana's legal share, inflows and releases to Andhra Pradesh, Telangana Today reports.",
+ "beats": {
+  "what": "Speaking in Nalgonda, he sought a time-bound irrigation schedule naming areas, canals and supply days for farmers.",
+  "why": "Nalgonda's Nagarjuna Sagar ayacut depends on Krishna releases, and tail-end fields often get little water.",
+  "care": "Farm water decides rabi crops, which feed into vegetable and rice supply to the city."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌊",
+    "label": "Krishna share dispute with AP"
+   }
+  ],
+  "event": {
+   "icon": "📄",
+   "label": "BRS seeks white paper"
+  },
+  "effects": [
+   {
+    "icon": "🌾",
+    "label": "Nalgonda irrigation schedule sought"
+   },
+   {
+    "icon": "🌾",
+    "label": "Monitoring of AP draws sought"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "If water falls short, he wants alternative crop plans, free seeds and compensation for losses."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should the State publish a Krishna water white paper?",
+   "opts": [
+    "Yes, full disclosure",
+    "Only storage data is enough",
+    "Not needed",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How much of the Krishna inflow reached Telangana's tanks?",
+    "Who monitors AP's diversions from shared projects?"
+   ],
+   "facts": [
+    {
+     "big": "~300",
+     "t": "Krishna inflows were reported at nearly *300 TMCft* this season.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/jagdish-reddy-seeks-krishna-water-white-paper"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "What BRS is asking for",
+   "steps": [
+    {
+     "t": "1",
+     "e": "Telangana's legal share disclosed"
+    },
+    {
+     "t": "2",
+     "e": "Inflows, draws and releases to AP"
+    },
+    {
+     "t": "3",
+     "e": "Canal-wise supply schedule"
+    },
+    {
+     "t": "4",
+     "e": "Crop aid if water falls short"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "An opposition demand; the government has not responded in the report."
+  },
+  {
+   "t": "big",
+   "v": "300 TMCft",
+   "l": "Krishna inflow questioned"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "300 TMCft",
+  "label": "Krishna inflow questioned",
+  "motion": "drift",
+  "scene": [
+   "🌊",
+   "📄",
+   "🌾"
+  ]
+ },
+ "watch": "Whether the government responds with storage and release figures.",
+ "thread": "tg-jagdish-reddy-krishna-white-paper-300-tmcft-nalgonda-ayacut",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "Jagdish Reddy demands white paper on Krishna River water",
+   "url": "https://telanganatoday.com/jagdish-reddy-seeks-krishna-water-white-paper"
+  }
+ ],
+ "updated": 1796126194358,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/12/jagdish-reddy-seeks-krishna-water-white-paper-d51eed2d.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "BRS demands a white paper on where *300 TMCft* of Krishna water went",
+ "twist": "He also wants continuous monitoring of AP's draws from Pothireddypadu, Srisailam and Nagarjuna Sagar.",
+ "layer": "state",
+ "areas": [
+  "Nalgonda",
+  "Nagarjuna Sagar",
+  "Srisailam"
+ ]
+}

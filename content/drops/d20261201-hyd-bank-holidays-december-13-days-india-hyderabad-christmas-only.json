@@ -1,0 +1,137 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-62",
+ "order": 1,
+ "heat": 2,
+ "readSecs": 30,
+ "topic": "money",
+ "hook": "December has *13* bank holidays nationwide, but Hyderabad's list is short",
+ "hook_b": "December has *13* bank holidays nationwide, but Hyderabad's list is short",
+ "tldr": "RBI's December list has 13 closure days across cities; for Hyderabad branches, the festival closure listed is Christmas on December 25, the Indian Express reports.",
+ "beats": {
+  "what": "Other closures fall in Itanagar, Kohima, Panaji, Gangtok, Shillong and Aizawl for local festivals and anniversaries.",
+  "why": "RBI sets bank holidays state by state, so national counts overstate closures in any one city.",
+  "care": "Plan branch visits around Dec 25 and the usual weekend closures; UPI and net banking keep running."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏦",
+    "label": "RBI's state-wise holiday list"
+   }
+  ],
+  "event": {
+   "icon": "📅",
+   "label": "13 closure days in December"
+  },
+  "effects": [
+   {
+    "icon": "🎄",
+    "label": "Hyderabad: Christmas listed"
+   },
+   {
+    "icon": "🎄",
+    "label": "Most closures in NE and Goa"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "December 25 is the single date branches close across all cities."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "How often do you still visit a bank branch?",
+   "opts": [
+    "Monthly or more",
+    "A few times a year",
+    "Almost never",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Do branch holidays still matter when most payments are digital?"
+   ],
+   "facts": [
+    {
+     "big": "Dec 25",
+     "t": "Christmas is the *only* December date closing branches in every city.",
+     "s": "The Indian Express",
+     "u": "https://indianexpress.com/article/india/rbi-bank-holidays-banks-to-remain-closed-for-13-days-in-december-check-dates-city-wise-closure-list-10986707/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "December closures (festival list)",
+   "steps": [
+    {
+     "t": "Dec 3, 19",
+     "e": "Panaji"
+    },
+    {
+     "t": "Dec 9-11",
+     "e": "Gangtok, Losoong"
+    },
+    {
+     "t": "Dec 24",
+     "e": "Aizawl, Kohima, Shillong"
+    },
+    {
+     "t": "Dec 25",
+     "e": "All cities incl. Hyderabad"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Hyderabad branches are mostly unaffected beyond Christmas."
+  },
+  {
+   "t": "big",
+   "v": "13",
+   "l": "Bank holidays across India"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "13",
+  "label": "Bank holidays across India",
+  "motion": "drift",
+  "scene": [
+   "🏦",
+   "📅",
+   "🎄"
+  ]
+ },
+ "watch": "Dec 25 branch closure across cities.",
+ "thread": "hyd-bank-holidays-december-13-days-india-hyderabad-christmas-only",
+ "sources": [
+  {
+   "name": "The Indian Express",
+   "title": "RBI Bank Holidays: Banks to remain closed for 13 days in December",
+   "url": "https://indianexpress.com/article/india/rbi-bank-holidays-banks-to-remain-closed-for-13-days-in-december-check-dates-city-wise-closure-list-10986707/"
+  }
+ ],
+ "updated": 1796126194358,
+ "img": {
+  "u": "https://images.indianexpress.com/2026/12/bank-closed.jpg",
+  "c": "The Indian Express"
+ },
+ "fact": "India's December has *13* bank holidays, but Hyderabad's festival list has just Christmas",
+ "twist": "Most of the 13 closures are in the Northeast and Goa; Dec 25 is the only one listed across all cities.",
+ "layer": "city",
+ "areas": [
+  "Hyderabad"
+ ]
+}

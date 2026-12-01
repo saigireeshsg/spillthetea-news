@@ -1,0 +1,167 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-78",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "transport",
+ "hook": "MMTS riders fell from *1.6 lakh* to about 50,000 a day",
+ "hook_b": "MMTS riders fell from *1.6 lakh* to about 50,000 a day",
+ "tldr": "IT commuters from Ghatkesar want at least four more MMTS services to Hitec City and Lingampalli as delays and cancellations pile up, Telangana Today reports.",
+ "beats": {
+  "what": "MMTS trains share tracks with express and goods trains and have no fixed platforms at Secunderabad, so they get held at loop lines.",
+  "why": "Hyderabad runs only about 80-88 suburban services, so a few evening trains carry thousands of commuters.",
+  "care": "East-side techies heading to Hitec City lose up to an hour a day when trains are cancelled or late."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🚆",
+    "label": "Shared tracks, few trains"
+   }
+  ],
+  "event": {
+   "icon": "⏱️",
+   "label": "Commuters seek 4 more MMTS runs"
+  },
+  "effects": [
+   {
+    "icon": "👥",
+    "label": "Ghatkesar to Hitec City crush"
+   },
+   {
+    "icon": "👥",
+    "label": "Riders drift back to roads"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Railway officials have indicated more services may become possible, but track constraints remain."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What would get you on the MMTS?",
+   "opts": [
+    "More trains at peak",
+    "On-time trains",
+    "Shuttles from stations",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why hasn't ridership recovered even as roads got busier?",
+    "Would a dedicated suburban track change punctuality?"
+   ],
+   "facts": [
+    {
+     "big": "80-88",
+     "t": "Hyderabad has only around *80-88* scheduled suburban train services.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/commuters-seek-four-more-mmts-services-from-ghatkesar-to-hitec-city"
+    },
+    {
+     "big": "1 hr",
+     "t": "Rail can save *30 minutes to an hour* over road at peak hours.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/commuters-seek-four-more-mmts-services-from-ghatkesar-to-hitec-city"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "MMTS daily riders",
+   "a": {
+    "v": 160000,
+    "d": "1.6 lakh",
+    "l": "Before pandemic"
+   },
+   "b": {
+    "v": 50000,
+    "d": "~50,000",
+    "l": "Now"
+   },
+   "goodIfUp": true,
+   "tone": "bad",
+   "verdict": "Fewer people use the cheaper, faster rail option."
+  },
+  {
+   "t": "bars",
+   "card": {
+    "title": "Secunderabad-Lingampalli travel time (min)",
+    "items": [
+     {
+      "label": "Road, peak",
+      "value": 90,
+      "display": "~90"
+     },
+     {
+      "label": "MMTS",
+      "value": 45,
+      "display": "40-45"
+     },
+     {
+      "label": "Express train",
+      "value": 30,
+      "display": "25-30"
+     }
+    ]
+   },
+   "tone": "neutral",
+   "verdict": "Rail is roughly twice as fast at peak."
+  },
+  {
+   "t": "big",
+   "v": "4",
+   "l": "More services sought"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "4",
+  "label": "More services sought",
+  "motion": "drift",
+  "scene": [
+   "🚆",
+   "⏱️",
+   "👥"
+  ]
+ },
+ "watch": "Whether South Central Railway adds the Ghatkesar-Hitec City services.",
+ "thread": "hyd-mmts-ghatkesar-hitec-city-4-more-services-ridership-1-6-lakh-to-50000",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "Commuters seek four more MMTS services from Ghatkesar to Hitec City",
+   "url": "https://telanganatoday.com/commuters-seek-four-more-mmts-services-from-ghatkesar-to-hitec-city"
+  }
+ ],
+ "updated": 1796126194357,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/12/mmts-delays-inconvenience-commuters-aed672fc.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "MMTS daily riders crashed from *1.6 lakh* to about 50,000 since the pandemic",
+ "twist": "Secunderabad to Lingampalli takes about 90 minutes by road but 40-45 minutes by MMTS, yet IT commuters still struggle to get trains.",
+ "layer": "near",
+ "areas": [
+  "Ghatkesar",
+  "Secunderabad",
+  "Hitec City",
+  "Lingampally",
+  "Falaknuma",
+  "Medchal"
+ ]
+}

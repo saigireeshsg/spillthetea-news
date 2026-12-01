@@ -1,0 +1,130 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-74",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "civic",
+ "hook": "Hyderabad roads crack and sink within *2-3 years*, Rotary Club tells MAUD",
+ "hook_b": "Hyderabad roads crack and sink within *2-3 years*, Rotary Club tells MAUD",
+ "tldr": "The Rotary Club of Hyderabad wrote to the MAUD department saying city roads are built without enough planning or supervision, Siasat reports.",
+ "beats": {
+  "what": "Its letter flags poor soil testing, missing slopes and gradients, and destroyed natural water channels, and seeks a technical audit of recently built and damaged roads.",
+  "why": "Roads built without drains or proper subgrade let water seep in, which the club links to early cracks in cement concrete roads.",
+  "care": "Potholes and sinking stretches mean slower rides, vehicle damage and repeated digging on your route."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🧱",
+    "label": "Weak planning and drainage"
+   }
+  ],
+  "event": {
+   "icon": "🛣️",
+   "label": "Rotary letter to MAUD"
+  },
+  "effects": [
+   {
+    "icon": "🕳️",
+    "label": "Audit of damaged roads sought"
+   },
+   {
+    "icon": "🕳️",
+    "label": "10-year upkeep framework sought"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "It also asked for rainwater-harvesting pits and proper side drains (nalas) along roads."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What would fix Hyderabad roads most?",
+   "opts": [
+    "Audit and penalise contractors",
+    "10-year maintenance contracts",
+    "Proper drains along roads",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Who checks road quality before contractors are paid?",
+    "Should road contracts include long-term repair duty?"
+   ],
+   "facts": [
+    {
+     "big": "10 yrs",
+     "t": "Rotary seeks a *minimum 10-year* road maintenance framework where contracts allow.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/hyderabad-roads-crack-sink-in-2-3-years-rotary-club-tells-govt-3590873/"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Road life: now vs asked",
+   "a": {
+    "v": 3,
+    "d": "2-3 yrs",
+    "l": "Cracks appear"
+   },
+   "b": {
+    "v": 10,
+    "d": "10 yrs",
+    "l": "Upkeep framework sought"
+   },
+   "tone": "neutral",
+   "verdict": "Residents' group wants roads maintained for a decade, not rebuilt every few years."
+  },
+  {
+   "t": "big",
+   "v": "2-3 yrs",
+   "l": "Before new roads crack"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "2-3 yrs",
+  "label": "Before new roads crack",
+  "motion": "drift",
+  "scene": [
+   "🧱",
+   "🛣️",
+   "🕳️"
+  ]
+ },
+ "watch": "Whether MAUD orders the technical audit of premature road damage.",
+ "thread": "hyd-roads-crack-sink-2-3-years-rotary-club-maud-10-year-maintenance",
+ "sources": [
+  {
+   "name": "Siasat",
+   "title": "Hyderabad roads crack, sink in 2-3 years, Rotary Club tells govt",
+   "url": "https://www.siasat.com/hyderabad-roads-crack-sink-in-2-3-years-rotary-club-tells-govt-3590873/"
+  }
+ ],
+ "updated": 1796126194356,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/12/roads-3.jpg",
+  "c": "Siasat"
+ },
+ "fact": "New Hyderabad roads crack and sink within *2-3 years*, Rotary Club warns government",
+ "twist": "The club wants a minimum 10-year maintenance framework for roads and accountability for substandard work done with public money.",
+ "layer": "city",
+ "areas": [
+  "Hyderabad"
+ ]
+}

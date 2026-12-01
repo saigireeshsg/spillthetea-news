@@ -1,0 +1,140 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-70",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "housing",
+ "hook": "Indiramma housing towers in Bowenpally: *140* flats allotted at foundation stone",
+ "hook_b": "Indiramma housing towers in Bowenpally: *140* flats allotted at foundation stone",
+ "tldr": "Housing Minister Ponguleti Srinivas Reddy and Minister Ponnam Prabhakar laid the foundation stone for Indiramma housing towers in Bowenpally, Secunderabad Cantonment, The Hindu reports.",
+ "beats": {
+  "what": "The towers come up on two acres of government land under the scheme's first phase; 140 beneficiaries were allotted flats.",
+  "why": "Legislators asked for more homes; the minister said more government land in the area will be identified.",
+  "care": "Allottees can flag quality issues on site instead of waiting for handover."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏗️",
+    "label": "Indiramma scheme phase 1"
+   }
+  ],
+  "event": {
+   "icon": "🏢",
+   "label": "Bowenpally towers launched"
+  },
+  "effects": [
+   {
+    "icon": "📮",
+    "label": "140 beneficiaries allotted"
+   },
+   {
+    "icon": "📮",
+    "label": "Complaint boxes at ORR sites"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "A complaint box will be placed at tower sites within ORR limits for grievances on work quality."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Will monthly site visits keep build quality honest?",
+   "opts": [
+    "Yes, it helps",
+    "Only with third-party checks",
+    "Not enough on its own",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will complaints from the box be tracked and answered?",
+    "How many towers are planned inside ORR in phase 1?"
+   ],
+   "facts": [
+    {
+     "big": "2 acres",
+     "t": "The Bowenpally towers sit on *two acres* of government land.",
+     "s": "The Hindu",
+     "u": "https://www.thehindu.com/news/cities/Hyderabad/complaint-box-at-indiramma-housing-towers-site-ministers-lay-foundation-stone-for-houses-over-two-acres-in-secunderabad-cantonment/article71764462.ece"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Bowenpally towers",
+   "steps": [
+    {
+     "t": "Dec 1",
+     "e": "Foundation stone, 140 allotted"
+    },
+    {
+     "t": "Monthly",
+     "e": "Beneficiaries inspect works"
+    },
+    {
+     "t": "Ongoing",
+     "e": "Complaint box on site"
+    },
+    {
+     "t": "Next",
+     "e": "More govt land to be identified"
+    }
+   ],
+   "tone": "good",
+   "verdict": "Allottees get a say in quality checks as building starts."
+  },
+  {
+   "t": "big",
+   "v": "140",
+   "l": "Flats allotted"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "140",
+  "label": "Flats allotted",
+  "motion": "drift",
+  "scene": [
+   "🏗️",
+   "🏢",
+   "📮"
+  ]
+ },
+ "watch": "Which other government plots in Cantonment are picked for more towers.",
+ "thread": "hyd-indiramma-housing-towers-bowenpally-140-allotted-complaint-box",
+ "sources": [
+  {
+   "name": "The Hindu",
+   "title": "Complaint box at Indiramma Housing towers site; Ministers lay foundation stone for houses over two acres in Secunderabad Cantonment",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/complaint-box-at-indiramma-housing-towers-site-ministers-lay-foundation-stone-for-houses-over-two-acres-in-secunderabad-cantonment/article71764462.ece"
+  }
+ ],
+ "updated": 1796126194357,
+ "img": {
+  "u": "https://th-i.thgim.com/public/news/cities/Hyderabad/g6z8pj/article71764457.ece/alternates/LANDSCAPE_1200/Image%2083.jpeg",
+  "c": "The Hindu"
+ },
+ "fact": "Bowenpally's Indiramma towers got *140* flat allottees on foundation day itself",
+ "twist": "Every Indiramma tower site inside ORR will get a complaint box, and beneficiaries can inspect works every month.",
+ "layer": "near",
+ "areas": [
+  "Bowenpally",
+  "Secunderabad Cantonment",
+  "Secunderabad"
+ ]
+}
