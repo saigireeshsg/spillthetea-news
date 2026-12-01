@@ -1,0 +1,153 @@
+{
+ "cat": "money",
+ "lead": "money",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-66",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "economy",
+ "hook": "Telangana has drawn *4%* of India's FDI since 2000",
+ "hook_b": "Telangana has drawn *4%* of India's FDI since 2000",
+ "tldr": "NITI Aayog vice-chairperson Ashok Kumar Lahiri said in Hyderabad that Telangana accounts for 4% of India's cumulative FDI since April 2000, ahead of the state's global investment summit, per The Times of India.",
+ "beats": {
+  "what": "India crossed $1 trillion in cumulative FDI in late 2024. Maharashtra has 31%, Karnataka 21%, Gujarat 15%, Delhi 13%, Tamil Nadu 6%, Haryana 5%, Telangana 4%.",
+  "why": "Telangana hosts the Invest Telangana Global Summit 2026 at Bharat Future City from December 7 to 9 to pitch to global investors.",
+  "care": "Foreign investment brings companies, offices and jobs; where it lands shapes which cities grow."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌍",
+    "label": "Global investment summit Dec 7-9"
+   }
+  ],
+  "event": {
+   "icon": "💼",
+   "label": "NITI data: Telangana at 4% of FDI"
+  },
+  "effects": [
+   {
+    "icon": "🏙️",
+    "label": "Maharashtra, Karnataka far ahead"
+   },
+   {
+    "icon": "🏙️",
+    "label": "Pressure to win investors"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Lahiri said attracting capital is not enough: states must build the capacity to use it productively."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Can the summit move Telangana up the FDI ranking?",
+   "opts": [
+    "Yes, noticeably",
+    "A little",
+    "Unlikely",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why does foreign investment cluster in a handful of states?",
+    "What would it take for Telangana to raise its share?"
+   ],
+   "facts": [
+    {
+     "big": "$1 tn",
+     "t": "India crossed *$1 trillion* in cumulative gross FDI inflows in late 2024.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/ts-share-of-india-fdi-at-4-niti-aayog-vice-chief/articleshow/136305459.cms"
+    },
+    {
+     "big": "2.62L",
+     "t": "India had more than *2.62 lakh* DPIIT-recognised startups in 2026, nearly half from tier-II and tier-III cities.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/ts-share-of-india-fdi-at-4-niti-aayog-vice-chief/articleshow/136305459.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "stack",
+   "l": "Share of India's cumulative FDI since 2000",
+   "parts": [
+    {
+     "l": "Maharashtra",
+     "v": 31
+    },
+    {
+     "l": "Karnataka",
+     "v": 21
+    },
+    {
+     "l": "Gujarat",
+     "v": 15
+    },
+    {
+     "l": "Delhi",
+     "v": 13
+    },
+    {
+     "l": "Tamil Nadu",
+     "v": 6
+    },
+    {
+     "l": "Haryana",
+     "v": 5
+    },
+    {
+     "l": "Telangana",
+     "v": 4
+    }
+   ],
+   "unit": "%",
+   "tone": "neutral",
+   "verdict": "FDI is concentrated in a few states; Telangana is seventh in this list."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#2b0f0f",
+   "#c0392b"
+  ],
+  "big": "4%",
+  "label": "Telangana share of India FDI since 2000",
+  "motion": "drift",
+  "scene": [
+   "🌍",
+   "💼",
+   "🏙️"
+  ]
+ },
+ "watch": "Investment announcements at the Invest Telangana Global Summit, December 7-9 at Bharat Future City.",
+ "thread": "tg-4-pct-india-fdi-niti-lahiri-maharashtra-31-summit-dec-7-9",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "T's share of India FDI at 4%: NITI Aayog vice-chief",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/ts-share-of-india-fdi-at-4-niti-aayog-vice-chief/articleshow/136305459.cms"
+  }
+ ],
+ "updated": 1796086701277,
+ "fact": "Telangana has drawn just *4%* of India's foreign investment since 2000",
+ "twist": "Maharashtra alone has 31%, nearly eight times Telangana's share.",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136305456,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "layer": "state",
+ "areas": [
+  "Hyderabad",
+  "Bharat Future City"
+ ]
+}

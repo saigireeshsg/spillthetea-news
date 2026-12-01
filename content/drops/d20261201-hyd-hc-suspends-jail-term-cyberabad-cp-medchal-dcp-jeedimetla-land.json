@@ -1,0 +1,133 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-60",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "courts",
+ "hook": "HC pauses *2-week* jail term for Cyberabad police chief",
+ "hook_b": "HC pauses *2-week* jail term for Cyberabad police chief",
+ "tldr": "A Telangana High Court division bench suspended a single judge's order sentencing Cyberabad police commissioner M Ramesh and Medchal Zone DCP N Koti Reddy to two weeks' simple imprisonment for contempt, per The Times of India.",
+ "beats": {
+  "what": "The bench of Justices Moushumi Bhattacharya and Renuka Yara said the punishment was disproportionate, but suspended only the jail term and ₹2,000 fines, not the whole order.",
+  "why": "The contempt case came from a disputed six-acre land parcel at Jeedimetla where the petitioner sought police protection.",
+  "care": "It tests how far police must act on court directions in civil land disputes."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏞️",
+    "label": "Jeedimetla land dispute"
+   }
+  ],
+  "event": {
+   "icon": "⚖️",
+   "label": "Jail term for top cops suspended"
+  },
+  "effects": [
+   {
+    "icon": "👮",
+    "label": "Police must decide pleas in 2 weeks"
+   },
+   {
+    "icon": "👮",
+    "label": "Appeal heard Dec 28"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The court told police to decide the petitioner's pending representations within two weeks."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should police have a role in civil land disputes?",
+   "opts": [
+    "Yes, to protect possession",
+    "No, courts only",
+    "Depends on the case",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Where does a police duty to act end in a civil dispute?"
+   ],
+   "facts": [
+    {
+     "big": "6 acres",
+     "t": "The dispute is over a *six-acre* land parcel at Jeedimetla.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/hc-suspends-jail-term-for-cyberabad-police-chief/articleshow/136306178.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "How the contempt case moved",
+   "steps": [
+    {
+     "t": "Feb 13",
+     "e": "Earlier order in first contempt plea"
+    },
+    {
+     "t": "Nov 26",
+     "e": "Single judge: 2 weeks jail, ₹2,000 fine"
+    },
+    {
+     "t": "Nov 30",
+     "e": "Bench suspends jail and fine"
+    },
+    {
+     "t": "Dec 28",
+     "e": "Next hearing"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "The case is still open; only the punishment is on hold."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "Dec 28",
+  "label": "next hearing",
+  "motion": "drift",
+  "scene": [
+   "🏞️",
+   "⚖️",
+   "👮"
+  ]
+ },
+ "watch": "Police decision on the representations within two weeks, then the hearing on December 28.",
+ "thread": "hyd-hc-suspends-jail-term-cyberabad-cp-medchal-dcp-jeedimetla-land",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "HC suspends jail term for Cyberabad police chief",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/hc-suspends-jail-term-for-cyberabad-police-chief/articleshow/136306178.cms"
+  }
+ ],
+ "updated": 1796086701278,
+ "fact": "High Court halts *two-week* jail term for Cyberabad's police commissioner and DCP",
+ "twist": "The bench kept the rest of the contempt order alive and gave police two weeks to act.",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136306177,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "layer": "near",
+ "areas": [
+  "Jeedimetla",
+  "Medchal"
+ ]
+}

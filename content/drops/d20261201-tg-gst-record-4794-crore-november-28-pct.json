@@ -1,0 +1,149 @@
+{
+ "cat": "money",
+ "lead": "money",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-70",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "economy",
+ "hook": "Telangana GST hits a record *₹4,794 crore* in November",
+ "hook_b": "Telangana GST hits a record *₹4,794 crore* in November",
+ "tldr": "Telangana collected a record ₹4,794 crore in GST in November, 28% more than November 2025, per commercial taxes department data reported by The Times of India.",
+ "beats": {
+  "what": "November GST beat the earlier monthly highs of ₹4,600 crore (April) and ₹4,594 crore (October). April-November GST totals ₹34,420 crore, up 20%.",
+  "why": "The department credits economic activity, private investment, higher public spending and drives against bogus GST registrations.",
+  "care": "GST is a big chunk of the money the state spends on schemes, roads and salaries."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🧾",
+    "label": "More spending, stricter tax checks"
+   }
+  ],
+  "event": {
+   "icon": "📈",
+   "label": "Record monthly GST collection"
+  },
+  "effects": [
+   {
+    "icon": "🏛️",
+    "label": "More money for state spending"
+   },
+   {
+    "icon": "🏛️",
+    "label": "El Niño may slow it next"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The department warned collections could slow in coming months because of El Niño and changes in GST refund rules."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "What do you think drives the GST jump most?",
+   "opts": [
+    "More spending and business",
+    "Stricter tax checks",
+    "Both equally",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How much of the jump comes from growth and how much from catching tax evasion?",
+    "How hard could El Niño hit collections in early 2027?"
+   ],
+   "facts": [
+    {
+     "big": "₹7,765 cr",
+     "t": "All commercial taxes (GST, VAT, professional tax) reached *₹7,765 crore* in November, up 24%.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-gst-hits-record-4794-cr-in-nov-jumps-28/articleshow/136306047.cms"
+    },
+    {
+     "big": "₹7,884 cr",
+     "t": "The highest commercial taxes month this year was July at *₹7,884 crore*.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-gst-hits-record-4794-cr-in-nov-jumps-28/articleshow/136306047.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Telangana GST, November",
+   "goodIfUp": true,
+   "tone": "good",
+   "verdict": "More tax money for the state to spend; the department expects it may slow.",
+   "a": {
+    "v": 3733.0,
+    "d": "₹3,733 cr",
+    "l": "Nov 2025"
+   },
+   "b": {
+    "v": 4794.0,
+    "d": "₹4,794 cr",
+    "l": "Nov 2026"
+   }
+  },
+  {
+   "t": "compare",
+   "l": "Total commercial taxes, Apr-Nov",
+   "goodIfUp": true,
+   "tone": "good",
+   "verdict": "GST, VAT and professional tax together up 18%.",
+   "a": {
+    "v": 50862.0,
+    "d": "₹50,862 cr",
+    "l": "2025"
+   },
+   "b": {
+    "v": 59877.0,
+    "d": "₹59,877 cr",
+    "l": "2026"
+   }
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#2b0f0f",
+   "#c0392b"
+  ],
+  "big": "₹4,794 cr",
+  "label": "GST in November 2026",
+  "motion": "drift",
+  "scene": [
+   "🧾",
+   "📈",
+   "🏛️"
+  ]
+ },
+ "watch": "December numbers, and whether the El Niño slowdown the department flagged shows up.",
+ "thread": "tg-gst-record-4794-crore-november-28-pct",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Telangana GST hits record ₹4,794 cr in Nov, jumps 28%",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-gst-hits-record-4794-cr-in-nov-jumps-28/articleshow/136306047.cms"
+  }
+ ],
+ "updated": 1796086701276,
+ "fact": "Telangana collected *₹4,794 crore* in GST in November, its best month ever",
+ "twist": "Monthly GST first crossed ₹4,000 crore only in January this year.",
+ "img": {
+  "u": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+  "c": "Times of India"
+ },
+ "layer": "state",
+ "areas": [
+  "Hyderabad"
+ ]
+}

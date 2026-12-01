@@ -1,0 +1,132 @@
+{
+ "cat": "planet",
+ "lead": "planet",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-60",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "weather",
+ "hook": "IMD expects a *warmer* winter after India's second-warmest November",
+ "hook_b": "IMD expects a *warmer* winter after India's second-warmest November",
+ "tldr": "IMD said most of India is likely to see above-normal day and night temperatures and fewer cold wave days from December 2026 to February 2027, per The Times of India.",
+ "beats": {
+  "what": "November 2026 was India's second-warmest November since 1901; northwest India and the south Peninsula also logged their second-warmest November.",
+  "why": "IMD links the warmth to El Niño, which may last until March-May 2027 before turning neutral by the monsoon.",
+  "care": "Milder winter nights in the south, and El Niño is already behind Hyderabad's summer water worries."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌡️",
+    "label": "El Niño warming South Asia"
+   }
+  ],
+  "event": {
+   "icon": "☀️",
+   "label": "IMD: warmer Dec-Feb"
+  },
+  "effects": [
+   {
+    "icon": "🧥",
+    "label": "Fewer cold wave days"
+   },
+   {
+    "icon": "🧥",
+    "label": "El Niño may last to May"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Some areas, including parts of central India, could still see above-normal cold wave days, IMD said."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Have you felt a milder winter so far?",
+   "opts": [
+    "Yes, much warmer",
+    "A bit warmer",
+    "Feels normal",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will a warmer winter affect reservoir levels before summer?"
+   ],
+   "facts": [
+    {
+     "big": "4-6 days",
+     "t": "North and northwest India normally get *4-6 cold wave days* between December and February.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/india/winter-likely-to-be-warmer-in-most-parts-of-the-country-imd/articleshow/136303035.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "El Niño outlook (IMD)",
+   "steps": [
+    {
+     "t": "Nov 2026",
+     "e": "2nd-warmest November since 1901"
+    },
+    {
+     "t": "Dec-Feb",
+     "e": "Above-normal temperatures likely"
+    },
+    {
+     "t": "Mar-May 2027",
+     "e": "El Niño may continue"
+    },
+    {
+     "t": "Monsoon 2027",
+     "e": "Expected to turn neutral"
+    }
+   ],
+   "tone": "bad",
+   "verdict": "Warmer than normal months ahead for most of India."
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#0f2a2a",
+   "#2e8b7a"
+  ],
+  "big": "1901",
+  "label": "records began; Nov 2026 was 2nd warmest",
+  "motion": "drift",
+  "scene": [
+   "🌡️",
+   "☀️",
+   "🧥"
+  ]
+ },
+ "watch": "IMD's monthly outlook for January and how El Niño evolves through March-May 2027.",
+ "thread": "india-warmer-winter-imd-dec-feb-2nd-warmest-november-south-peninsula",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Winter likely to be warmer in most parts of the country: IMD",
+   "url": "https://timesofindia.indiatimes.com/india/winter-likely-to-be-warmer-in-most-parts-of-the-country-imd/articleshow/136303035.cms"
+  }
+ ],
+ "updated": 1796086701279,
+ "fact": "India just had its *second-warmest* November since records began in 1901",
+ "twist": "El Niño may last until March-May 2027 but turn neutral by next monsoon.",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136303082,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "layer": "india",
+ "areas": [
+  "Hyderabad"
+ ]
+}

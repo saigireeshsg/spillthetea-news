@@ -1,0 +1,135 @@
+{
+ "cat": "money",
+ "lead": "money",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-62",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "economy",
+ "hook": "Telangana among states with the sharpest *subsidy* spending rise",
+ "hook_b": "Telangana among states with the sharpest *subsidy* spending rise",
+ "tldr": "Citing CAG data, NITI Aayog vice-chairperson Ashok Kumar Lahiri said in Hyderabad that Telangana was among the states with the highest increases in subsidy spending over three years, per The Times of India.",
+ "beats": {
+  "what": "Lahiri named Telangana with Jharkhand, Kerala, Odisha and Uttar Pradesh. He said the line between welfare and freebies is blurring and even the Election Commission has not defined freebies.",
+  "why": "He said rising subsidies and cash transfers squeeze money for roads, irrigation and schools.",
+  "care": "How the state splits its budget decides what reaches you as schemes versus new roads, metros or schools."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "💸",
+    "label": "Subsidies and cash transfers rising"
+   }
+  ],
+  "event": {
+   "icon": "🏛️",
+   "label": "NITI vice-chair flags strain"
+  },
+  "effects": [
+   {
+    "icon": "🛣️",
+    "label": "Less room for roads, schools"
+   },
+   {
+    "icon": "🛣️",
+    "label": "Debate on welfare vs freebie"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "He said the test should be a scheme's purpose, design, who benefits and its long-term impact, citing Tamil Nadu's 1956-57 mid-day meal scheme."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Where should more state money go?",
+   "opts": [
+    "Welfare and cash schemes",
+    "Roads, schools, infra",
+    "A balance of both",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Which Telangana schemes would pass the purpose-and-impact test he describes?",
+    "Who should decide what counts as a freebie?"
+   ],
+   "facts": [
+    {
+     "big": "12.9%",
+     "t": "State governments' subsidy spending rose *12.9%* in 2020-21 and 11.2% in 2021-22.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/welfare-or-freebie-blurred-line-puts-states-finances-under-strain-niti-aayog-vice-chairperson-ashok-kumar-lahiri/articleshow/136305508.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Subsidies as share of states' revenue spending",
+   "tone": "neutral",
+   "verdict": "A rising share: more support for beneficiaries, less room for building assets.",
+   "a": {
+    "v": 7.8,
+    "d": "7.8%",
+    "l": "2019-20"
+   },
+   "b": {
+    "v": 8.2,
+    "d": "8.2%",
+    "l": "2021-22"
+   }
+  },
+  {
+   "t": "meter",
+   "l": "States' revenue receipts on committed spending",
+   "v": 62,
+   "unit": "%",
+   "tone": "neutral",
+   "verdict": "Salaries, pensions, interest and subsidies take most of the money.",
+   "max": 100,
+   "d": "62%"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#2b0f0f",
+   "#c0392b"
+  ],
+  "big": "62%",
+  "label": "states' revenue receipts on committed spending",
+  "motion": "drift",
+  "scene": [
+   "💸",
+   "🏛️",
+   "🛣️"
+  ]
+ },
+ "watch": "How the next Telangana budget splits money between schemes and capital works.",
+ "thread": "tg-subsidy-spending-among-highest-rise-niti-lahiri-62-pct-committed",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Welfare or freebie? Blurred line puts states' finances under strain",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/welfare-or-freebie-blurred-line-puts-states-finances-under-strain-niti-aayog-vice-chairperson-ashok-kumar-lahiri/articleshow/136305508.cms"
+  }
+ ],
+ "updated": 1796086701278,
+ "fact": "Telangana is among *5* states with the steepest subsidy spending rise: NITI",
+ "twist": "About 62% of states' revenue receipts already go to salaries, pensions, interest and subsidies.",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136305502,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "layer": "state",
+ "areas": [
+  "Hyderabad"
+ ]
+}

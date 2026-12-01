@@ -1,0 +1,135 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-01",
+ "sort": "2026-12-01-62",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "health",
+ "hook": "*92%* of surveyed parents say junk food ads mislead kids",
+ "hook_b": "*92%* of surveyed parents say junk food ads mislead kids",
+ "tldr": "A BPNI and LocalCircles survey with 17,427 responses found most Hyderabad parents think ads make unhealthy packaged foods look healthier, per The Times of India.",
+ "beats": {
+  "what": "92% said ads make products seem healthy or suitable for children; 85% want curbs on celebrity and influencer promotions; 68% want cartoon and toy-based marketing banned.",
+  "why": "The Supreme Court told FSSAI to revise draft front-of-pack labelling rules within 10 weeks, calling its framework inadequate.",
+  "care": "What lands on food labels and in ads shapes what kids and teens ask for and eat."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "📺",
+    "label": "Ads make snacks look healthy"
+   }
+  ],
+  "event": {
+   "icon": "🍟",
+   "label": "Survey: parents want curbs"
+  },
+  "effects": [
+   {
+    "icon": "🧒",
+    "label": "SC deadline for FSSAI labels"
+   },
+   {
+    "icon": "🧒",
+    "label": "Push for ad limits"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Parents said TV and OTT ads (64%) drive kids' demand more than celebrity endorsements (57%) or packaging and cartoons (51%)."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should junk food ads aimed at kids be restricted?",
+   "opts": [
+    "Yes, ban them",
+    "Limit timing only",
+    "No, labels are enough",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Would labels alone change what kids pick, without ad limits?",
+    "Could the same marketing tricks sell healthy food?"
+   ],
+   "facts": [
+    {
+     "big": "20+",
+     "t": "More than *20 countries*, including Norway, the UK and Chile, restrict unhealthy food marketing to children.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/from-cartoon-characters-to-celebrities-junk-food-ads-sway-children-says-study/articleshow/136306146.cms"
+    },
+    {
+     "big": "61%",
+     "t": "*61%* of respondents backed restricting such ads between 6 am and 11 pm.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/from-cartoon-characters-to-celebrities-junk-food-ads-sway-children-says-study/articleshow/136306146.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "meter",
+   "l": "Parents who say ads make junk food seem healthy",
+   "v": 92,
+   "unit": "%",
+   "tone": "bad",
+   "verdict": "Most parents feel ads mislead children about packaged food.",
+   "max": 100,
+   "d": "92%"
+  },
+  {
+   "t": "meter",
+   "l": "Parents who want cartoon and toy-based marketing banned",
+   "v": 68,
+   "max": 100,
+   "unit": "%",
+   "tone": "neutral",
+   "verdict": "Two in three back a ban on cartoon-led marketing.",
+   "d": "68%"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "17,427",
+  "label": "survey responses",
+  "motion": "drift",
+  "scene": [
+   "📺",
+   "🍟",
+   "🧒"
+  ]
+ },
+ "watch": "FSSAI's revised front-of-pack labelling rules, due within 10 weeks of the Supreme Court order.",
+ "thread": "hyd-junk-food-ads-92-pct-parents-mislead-kids-85-pct-curb-influencers",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "From cartoon characters to celebrities, junk food ads sway children, says study",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/from-cartoon-characters-to-celebrities-junk-food-ads-sway-children-says-study/articleshow/136306146.cms"
+  }
+ ],
+ "updated": 1796086701278,
+ "fact": "*92%* of parents surveyed say junk food ads make snacks look healthy",
+ "twist": "An ICMR-NIN study found a glossy millet porridge photo drew 50% more positive responses from teens than a plain bowl.",
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136306145,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "layer": "city",
+ "areas": [
+  "Hyderabad"
+ ]
+}
