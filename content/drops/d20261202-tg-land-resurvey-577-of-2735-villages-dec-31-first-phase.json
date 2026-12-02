@@ -1,0 +1,121 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-80",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "land",
+ "hook": "Land resurvey covers *577 of 2,735* villages, Dec 31 target",
+ "hook_b": "Land resurvey covers *577 of 2,735* villages, Dec 31 target",
+ "tldr": "Revenue minister Ponguleti Srinivas Reddy asked collectors to finish the first phase of the statewide land resurvey by Dec 31, TOI reports.",
+ "beats": {
+  "what": "At a secretariat review with officials from 10 districts, the minister told collectors to follow the government's SOP and protect farmers' and landowners' rights.",
+  "why": "The government says the three-phase resurvey aims for a dispute-free land record in Telangana.",
+  "care": "If your family owns land, the resurvey can change how your plot is measured and recorded."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🗺️",
+    "label": "Long-running land disputes"
+   }
+  ],
+  "event": {
+   "icon": "📏",
+   "label": "Dec 31 deadline for phase one"
+  },
+  "effects": [
+   {
+    "icon": "🏡",
+    "label": "Notices before surveys"
+   },
+   {
+    "icon": "🏡",
+    "label": "Village awareness drives"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "A second SOP was issued after officials reported field problems with the first one."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Has your family faced a land record problem?",
+   "opts": [
+    "Yes",
+    "No",
+    "Never checked",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Can about 2,150 villages be resurveyed in a month?",
+    "How will objections from landowners be settled?"
+   ],
+   "facts": [
+    {
+     "big": "10",
+     "t": "Collectors from *10 districts*, including Nalgonda, Medak and Mahabubnagar, joined this review round.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/ponguleti-tells-collectors-to-carry-out-comprehensive-land-resurvey-with-utmost-responsibility-sets-dec-31-deadline-for-first-phase/articleshow/136335958.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "meter",
+   "l": "First-phase villages resurveyed",
+   "v": 577,
+   "max": 2735,
+   "unit": "",
+   "d": "577 of 2,735",
+   "tone": "neutral",
+   "verdict": "About 21% of phase-one villages are done, with a Dec 31 target."
+  },
+  {
+   "t": "big",
+   "v": "577",
+   "l": "Villages resurveyed so far"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "577",
+  "label": "Villages resurveyed so far",
+  "motion": "drift",
+  "scene": [
+   "🗺️",
+   "📏",
+   "🏡"
+  ]
+ },
+ "watch": "Whether phase one finishes by Dec 31 and when phases two and three begin.",
+ "thread": "tg-land-resurvey-577-of-2735-villages-dec-31-first-phase",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Ponguleti tells collectors to carry out comprehensive land resurvey, sets Dec 31 deadline for first phase",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/ponguleti-tells-collectors-to-carry-out-comprehensive-land-resurvey-with-utmost-responsibility-sets-dec-31-deadline-for-first-phase/articleshow/136335958.cms"
+  }
+ ],
+ "updated": 1796173070002,
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136335955,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "Telangana land resurvey done in just *577 of 2,735* first-phase villages",
+ "twist": "Officials must serve notices first and survey only with landowners present, the revenue minister said.",
+ "layer": "state"
+}

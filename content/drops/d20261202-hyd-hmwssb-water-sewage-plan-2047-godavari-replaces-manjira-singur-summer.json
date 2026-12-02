@@ -1,0 +1,140 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-88",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "water",
+ "hook": "Water board told to plan Hyderabad's taps till *2047*",
+ "hook_b": "Water board told to plan Hyderabad's taps till *2047*",
+ "tldr": "MA&UD Secretary Sarfaraz Ahmad directed HMWSSB to prepare a drinking water and wastewater strategy for Hyderabad up to 2047, Telangana Today reports.",
+ "beats": {
+  "what": "At a review in Khairatabad, the board briefed the secretary on reservoir storage, summer preparedness, finances and expansion plans.",
+  "why": "The board was also asked to prepare for possible El Niño-related shortages and expand Godavari supplies.",
+  "care": "Interconnected pipelines and emergency pumping decide how steady your supply stays in a dry summer."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🌡️",
+    "label": "El Niño shortage risk"
+   }
+  ],
+  "event": {
+   "icon": "💧",
+   "label": "HMWSSB told to plan till 2047"
+  },
+  "effects": [
+   {
+    "icon": "🚰",
+    "label": "Godavari backs up Manjira-Singur areas"
+   },
+   {
+    "icon": "🚰",
+    "label": "New pipeline links at Muthangi, Velimela"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Officials say a targeted summer action plan based on demand projections and reservoir checks is already in place."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Which water fix should Hyderabad prioritise?",
+   "opts": [
+    "More reservoirs and pipelines",
+    "More Godavari water for the west",
+    "Linking Mission Bhagiratha pipes",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How much Godavari water can western Hyderabad actually get this summer?",
+    "Will a 2047 plan account for the city's growth beyond the ORR?"
+   ],
+   "facts": [
+    {
+     "big": "6",
+     "t": "Priorities include *emergency pumping stations*, more reservoirs and diverting water to Ghanpur balancing reservoir.",
+     "s": "Telangana Today",
+     "u": "https://telanganatoday.com/hmwssb-told-to-plan-till-2047"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "The water plan, step by step",
+   "steps": [
+    {
+     "t": "Dec 1",
+     "e": "Secretary reviews HMWSSB"
+    },
+    {
+     "t": "Summer",
+     "e": "Godavari supplements Manjira-Singur areas"
+    },
+    {
+     "t": "Next",
+     "e": "Muthangi, Velimela pipeline links"
+    },
+    {
+     "t": "2047",
+     "e": "Long-term plan horizon"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Short-term summer steps and a long-term plan are both on the table; no dates for the new links yet."
+  },
+  {
+   "t": "big",
+   "v": "2047",
+   "l": "Planning horizon for water"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "2047",
+  "label": "Planning horizon for water",
+  "motion": "drift",
+  "scene": [
+   "🌡️",
+   "💧",
+   "🚰"
+  ]
+ },
+ "watch": "Whether the board releases the 2047 strategy and when the Muthangi and Velimela interconnections are built.",
+ "thread": "hyd-hmwssb-water-sewage-plan-2047-godavari-replaces-manjira-singur-summer",
+ "sources": [
+  {
+   "name": "Telangana Today",
+   "title": "HMWSSB asked to prepare Hyderabad water supply plan till 2047",
+   "url": "https://telanganatoday.com/hmwssb-told-to-plan-till-2047"
+  }
+ ],
+ "updated": 1796173070002,
+ "img": {
+  "u": "https://media.telanganatoday.com/wp-content/uploads/2026/12/hmwssb-told-to-plan-till-2047-539412ab.jpg",
+  "c": "Telangana Today"
+ },
+ "fact": "HMWSSB told to plan Hyderabad's water and sewage needs until *2047*",
+ "twist": "This summer, Godavari water will supplement areas that have depended on the Manjira and Singur reservoirs.",
+ "layer": "city",
+ "areas": [
+  "Khairatabad",
+  "Muthangi",
+  "Velimela"
+ ]
+}

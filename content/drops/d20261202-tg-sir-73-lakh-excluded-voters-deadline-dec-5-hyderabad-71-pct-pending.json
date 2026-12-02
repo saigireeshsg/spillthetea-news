@@ -1,0 +1,175 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-90",
+ "order": 1,
+ "heat": 5,
+ "readSecs": 30,
+ "topic": "elections",
+ "hook": "73 lakh voters dropped from rolls get *5 more days* to return",
+ "hook_b": "73 lakh voters dropped from rolls get *5 more days* to return",
+ "tldr": "The Election Commission extended the deadline for fresh enumeration forms under Telangana's Special Intensive Revision from Nov 30 to Dec 5, TOI reports.",
+ "beats": {
+  "what": "Eligible voters among the 73.39 lakh excluded from the Aug 17 draft rolls can submit fresh enumeration forms until Dec 5; the final roll comes out Dec 22.",
+  "why": "The extension followed a request from Telangana's chief electoral officer after a poor response to the extra chance given from Nov 18.",
+  "care": "If your name was dropped as shifted, absent, dead or duplicate, this window decides whether you are on the final roll."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "📋",
+    "label": "73 lakh names cut from draft rolls"
+   }
+  ],
+  "event": {
+   "icon": "🗳️",
+   "label": "ECI extends form deadline to Dec 5"
+  },
+  "effects": [
+   {
+    "icon": "🧾",
+    "label": "More time to get back on the roll"
+   },
+   {
+    "icon": "🧾",
+    "label": "Final roll still on Dec 22"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Hyderabad district holds 22,958 of 32,100 pending voter-record decisions, 71.5% of the state's backlog."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Have you checked your name on the draft voter roll?",
+   "opts": [
+    "Yes, it's there",
+    "Yes, and it's missing",
+    "Haven't checked",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Why did so few excluded voters file fresh forms in the first window?",
+    "How will Hyderabad clear 22,958 pending cases before Dec 22?"
+   ],
+   "facts": [
+    {
+     "big": "3.38 cr",
+     "t": "Telangana had *3,38,26,448* voters before SIR; the draft roll listed 2,64,87,213.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
+    },
+    {
+     "big": "71.5%",
+     "t": "Hyderabad has *71.5%* of pending record cases, versus 29 in Rangareddy and 22 in Medchal-Malkajgiri.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "stack",
+   "l": "Why 73.39 lakh voters were excluded",
+   "parts": [
+    {
+     "l": "Permanently shifted",
+     "v": 45.1
+    },
+    {
+     "l": "Absent / untraceable",
+     "v": 11.2
+    },
+    {
+     "l": "Deceased",
+     "v": 9.2
+    },
+    {
+     "l": "Enrolled elsewhere",
+     "v": 6.7
+    }
+   ],
+   "total": "73.39 lakh",
+   "tone": "neutral",
+   "verdict": "Most exclusions are voters marked as having moved; eligible ones can still apply."
+  },
+  {
+   "t": "timeline",
+   "l": "What happens next",
+   "steps": [
+    {
+     "t": "Dec 5",
+     "e": "Last day for fresh forms"
+    },
+    {
+     "t": "Dec 10",
+     "e": "Forms disposed"
+    },
+    {
+     "t": "Dec 15",
+     "e": "Claims and objections settled"
+    },
+    {
+     "t": "Dec 22",
+     "e": "Final roll published"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Only the form deadline moved; the final roll date stays."
+  },
+  {
+   "t": "big",
+   "v": "Dec 5",
+   "l": "New deadline for fresh forms"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "Dec 5",
+  "label": "New deadline for fresh forms",
+  "motion": "drift",
+  "scene": [
+   "📋",
+   "🗳️",
+   "🧾"
+  ]
+ },
+ "learn": {
+  "t": "SIR = Special Intensive Revision, a house-to-house re-check of the voter list",
+  "show": true
+ },
+ "watch": "Disposal of forms ends Dec 10, claims and objections Dec 15, and the final roll is published Dec 22.",
+ "thread": "tg-sir-73-lakh-excluded-voters-deadline-dec-5-hyderabad-71-pct-pending",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "EC gives 73 lakh excluded Telangana voters 5 more days to get back on rolls",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
+  }
+ ],
+ "updated": 1796173070001,
+ "img": {
+  "u": "https://cdn.siasat.com/wp-content/uploads/2026/12/download-54.jpg",
+  "c": "Siasat"
+ },
+ "fact": "Telangana's *73.39 lakh* voters cut from draft rolls get till Dec 5",
+ "twist": "Only about 1,000 excluded voters had filed fresh forms by Nov 25, TOI reported.",
+ "layer": "state",
+ "areas": [
+  "Hyderabad",
+  "Rangareddy",
+  "Medchal-Malkajgiri"
+ ]
+}

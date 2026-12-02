@@ -1,0 +1,139 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-78",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "traffic",
+ "hook": "Dec 7-9 summit: *52* sessions, special routes from airport",
+ "hook_b": "Dec 7-9 summit: *52* sessions, special routes from airport",
+ "tldr": "Chief Secretary Sanjay Jaju inspected the Invest Global Summit venue at Bharat Future City and reviewed arrangements, TOI reports.",
+ "beats": {
+  "what": "The summit will have 25 sector councils running 52 discussions on four platforms, with QR-code passes for delegates.",
+  "why": "The state expects global investors, Fortune 500 executives and foreign government representatives at the three-day event.",
+  "care": "Expect security and traffic changes on routes linking the airport, ORR and Future City from Dec 7 to 9."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏛️",
+    "label": "State seeks global investment"
+   }
+  ],
+  "event": {
+   "icon": "🎤",
+   "label": "CS reviews summit venue"
+  },
+  "effects": [
+   {
+    "icon": "🚦",
+    "label": "Special routes from RGIA, ORR"
+   },
+   {
+    "icon": "🚦",
+    "label": "QR passes and layered security"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "Evening programmes will feature Pochampally, Gadwal and Narayanpet weaving traditions for delegates."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Will the summit change your travel plans on Dec 7-9?",
+   "opts": [
+    "Yes, I use that route",
+    "No, not my route",
+    "Waiting for a police advisory",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How will the special routes affect regular airport traffic?",
+    "What share of announced summit MoUs usually turn into projects?"
+   ],
+   "facts": [
+    {
+     "big": "5",
+     "t": "Delegates get *5 heritage experiences*, including Kakatiya architecture and handloom traditions.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-govt-steps-up-preparations-for-global-investment-summit-cs-inspects-arrangements/articleshow/136335987.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Summit countdown",
+   "steps": [
+    {
+     "t": "Dec 1",
+     "e": "CS inspects venue"
+    },
+    {
+     "t": "Before Dec 7",
+     "e": "Online delegate registration, QR passes"
+    },
+    {
+     "t": "Dec 7-9",
+     "e": "25 councils, 52 sessions, 4 stages"
+    },
+    {
+     "t": "Evenings",
+     "e": "Cultural shows, heritage experiences"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Venue works are under review; traffic arrangements apply during the event."
+  },
+  {
+   "t": "big",
+   "v": "52",
+   "l": "Summit discussions"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "52",
+  "label": "Summit discussions",
+  "motion": "drift",
+  "scene": [
+   "🏛️",
+   "🎤",
+   "🚦"
+  ]
+ },
+ "watch": "Traffic police advisories for the RGIA-ORR-Future City routes ahead of Dec 7.",
+ "thread": "hyd-global-summit-dec-7-9-52-sessions-special-traffic-routes-rgia-orr-future-city",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Telangana Govt Steps Up Preparations for Global Investment Summit: CS inspects arrangements",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-govt-steps-up-preparations-for-global-investment-summit-cs-inspects-arrangements/articleshow/136335987.cms"
+  }
+ ],
+ "updated": 1796173070002,
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136339385,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "Telangana's Dec 7-9 summit packs *52* discussions across four parallel stages",
+ "twist": "Special traffic routes will connect RGIA and the ORR to Bharat Future City for the event.",
+ "layer": "city",
+ "areas": [
+  "Bharat Future City",
+  "Shamshabad"
+ ]
+}

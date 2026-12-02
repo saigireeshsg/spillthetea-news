@@ -1,0 +1,135 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-70",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "courts",
+ "hook": "HC orders fresh enquiry for *44* sacked Nirmal workers",
+ "hook_b": "HC orders fresh enquiry for *44* sacked Nirmal workers",
+ "tldr": "The Telangana High Court said the 44 workers were terminated without notice, enquiry or a hearing, and told the Nirmal collector to reconsider, TOI reports.",
+ "beats": {
+  "what": "A Bench of Acting Chief Justice P Sam Koshy and Justice Suddala Chalapathi Rao partly allowed the state's appeal and sent the matter back for fresh consideration.",
+  "why": "The state alleged irregularities in the 2022 appointments, while the workers said they were removed without due process.",
+  "care": "The ruling restates that government staff must get a notice and a hearing before being removed."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "⚖️",
+    "label": "Terminations without notice"
+   }
+  ],
+  "event": {
+   "icon": "🏛️",
+   "label": "HC orders fresh enquiry"
+  },
+  "effects": [
+   {
+    "icon": "💼",
+    "label": "Collector must issue notices"
+   },
+   {
+    "icon": "💼",
+    "label": "Unpaid salaries to be verified"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The court upheld the order to verify and pay salaries for the period the workers actually served."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Should a hearing always come before a government job termination?",
+   "opts": [
+    "Yes, always",
+    "Depends on the allegation",
+    "No",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How long will a fresh enquiry take after four years?",
+    "What happens to the workers if irregularities are proven?"
+   ],
+   "facts": [
+    {
+     "big": "5+",
+     "t": "Workers say they served *over five months* before termination with no show-cause notice.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-orders-fresh-probe-in-nirmal-employee-terminations/articleshow/136345707.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "Four years of the Nirmal case",
+   "steps": [
+    {
+     "t": "Dec 2021",
+     "e": "Posts notified"
+    },
+    {
+     "t": "Feb 2022",
+     "e": "44 workers appointed"
+    },
+    {
+     "t": "Jul 2022",
+     "e": "Terminated (told in Nov 2022)"
+    },
+    {
+     "t": "Dec 2026",
+     "e": "HC orders fresh enquiry"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "The case returns to the collector; neither side's claims are settled yet."
+  },
+  {
+   "t": "big",
+   "v": "44",
+   "l": "Workers get a fresh hearing"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "44",
+  "label": "Workers get a fresh hearing",
+  "motion": "drift",
+  "scene": [
+   "⚖️",
+   "🏛️",
+   "💼"
+  ]
+ },
+ "watch": "The Nirmal collector's notices, the workers' replies and the fresh orders after enquiry.",
+ "thread": "tg-hc-fresh-enquiry-44-sacked-nirmal-municipal-workers-unpaid-salaries",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Telangana high court orders fresh probe in Nirmal employee terminations",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-orders-fresh-probe-in-nirmal-employee-terminations/articleshow/136345707.cms"
+  }
+ ],
+ "updated": 1796173070003,
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-133014531,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "High Court orders a fresh enquiry for *44* sacked Nirmal municipal workers",
+ "twist": "The workers say they served more than five months in 2022 without being paid any salary.",
+ "layer": "state"
+}
