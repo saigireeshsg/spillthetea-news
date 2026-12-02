@@ -41,7 +41,7 @@
   {
    "k": "tea",
    "title": "🆕 What's new",
-   "body": "Hyderabad district holds 22,958 of 32,100 pending voter-record decisions, 71.5% of the state's backlog."
+   "body": "Update: just 520 enumeration forms in 12 days, while about 6.5 lakh Form-6 new-voter applications came in, the state CEO said."
   },
   {
    "k": "poll",
@@ -72,6 +72,12 @@
      "t": "Hyderabad has *71.5%* of pending record cases, versus 29 in Rangareddy and 22 in Medchal-Malkajgiri.",
      "s": "Times of India",
      "u": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
+    },
+    {
+     "big": "6.5L",
+     "t": "Telangana got about *6.5 lakh* Form-6 applications; 2-3 lakh came during claims and objections.",
+     "s": "Siasat",
+     "u": "https://www.siasat.com/telangana-sir-only-520-enumeration-forms-received-in-12-days-3591469/"
     }
    ]
   }
@@ -157,15 +163,20 @@
    "name": "Times of India",
    "title": "EC gives 73 lakh excluded Telangana voters 5 more days to get back on rolls",
    "url": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
+  },
+  {
+   "name": "Siasat",
+   "title": "Telangana SIR: Only 520 enumeration forms received in 12 days",
+   "url": "https://www.siasat.com/telangana-sir-only-520-enumeration-forms-received-in-12-days-3591469/"
   }
  ],
- "updated": 1796173070001,
+ "updated": 1796195415861,
  "img": {
   "u": "https://cdn.siasat.com/wp-content/uploads/2026/12/download-54.jpg",
   "c": "Siasat"
  },
  "fact": "Telangana's *73.39 lakh* voters cut from draft rolls get till Dec 5",
- "twist": "Only about 1,000 excluded voters had filed fresh forms by Nov 25, TOI reported.",
+ "twist": "Only *520* forms came in over 12 days to Dec 1 from voters wrongly marked absent, shifted or dead, Siasat reports.",
  "layer": "state",
  "areas": [
   "Hyderabad",

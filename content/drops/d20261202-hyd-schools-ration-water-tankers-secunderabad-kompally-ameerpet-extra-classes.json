@@ -1,0 +1,140 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-84",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "water",
+ "hook": "Hyderabad schools ration water as borewells dry up, flush with *drums*",
+ "hook_b": "Hyderabad schools ration water as borewells dry up, flush with *drums*",
+ "tldr": "With groundwater drying up, schools in Hyderabad are rationing water, relying on HMWSSB tankers and teaching conservation, TOI reports.",
+ "beats": {
+  "what": "At a Secunderabad private school, students scoop water from drums to flush toilets and drinking water comes only during breaks; the school orders 17,000-litre-plus HMWSSB tankers on alternate days.",
+  "why": "The school's groundwater source dried up last month as Telangana deals with an acute water crisis.",
+  "care": "If you're a student or parent, expect water rules at school: carry a bottle, and watch for timetable changes."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "💧",
+    "label": "Groundwater dried up last month"
+   }
+  ],
+  "event": {
+   "icon": "🏫",
+   "label": "Schools ration water"
+  },
+  "effects": [
+   {
+    "icon": "🪣",
+    "label": "Drums in washrooms"
+   },
+   {
+    "icon": "🪣",
+    "label": "Extra classes in case of disruption"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "A Kompally school has made water bottles mandatory and asks students to pour leftover water into plant pots."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Has the water shortage changed anything at your school or college?",
+   "opts": [
+    "Yes, a lot",
+    "A little",
+    "Not yet",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Who decides if classes go online over water?",
+    "How many schools rely only on groundwater?"
+   ],
+   "facts": [
+    {
+     "big": "0",
+     "t": "The school education department says it got *no complaints* about school water curbs.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/as-taps-run-dry-city-schools-ration-water-teach-conservation-lessons/articleshow/136346724.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "timeline",
+   "l": "How one school is coping",
+   "steps": [
+    {
+     "t": "Last month",
+     "e": "Groundwater dries up"
+    },
+    {
+     "t": "Alternate days",
+     "e": "HMWSSB tanker, 17,000+ L"
+    },
+    {
+     "t": "By 2.30 pm",
+     "e": "Washroom drums run out"
+    },
+    {
+     "t": "Feb",
+     "e": "Ameerpet school aims to finish syllabus"
+    }
+   ],
+   "tone": "bad",
+   "verdict": "Schools that relied on groundwater now depend on tankers."
+  },
+  {
+   "t": "big",
+   "v": "17,000 L",
+   "l": "Each tanker order, alternate days"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "17,000 L",
+  "label": "Each tanker order, alternate days",
+  "motion": "drift",
+  "scene": [
+   "💧",
+   "🏫",
+   "🪣"
+  ]
+ },
+ "watch": "The school education department says it has had no complaints and will act if any are reported.",
+ "thread": "hyd-schools-ration-water-tankers-secunderabad-kompally-ameerpet-extra-classes",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "As taps run dry, city schools ration water, teach conservation lessons",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/as-taps-run-dry-city-schools-ration-water-teach-conservation-lessons/articleshow/136346724.cms"
+  }
+ ],
+ "updated": 1796195415861,
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136346722,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "Some Hyderabad schools now ration drinking water to breaks *every 2-3 hours*",
+ "twist": "An Ameerpet school is running extra classes to finish the syllabus by Feb, in case the year is cut short.",
+ "layer": "near",
+ "areas": [
+  "Secunderabad",
+  "Ameerpet",
+  "Kompally"
+ ]
+}

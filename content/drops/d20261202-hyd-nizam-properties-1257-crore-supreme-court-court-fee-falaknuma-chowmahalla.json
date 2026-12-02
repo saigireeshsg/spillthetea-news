@@ -1,0 +1,148 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-83",
+ "order": 1,
+ "heat": 3,
+ "readSecs": 30,
+ "topic": "heritage",
+ "hook": "₹1,257 crore Nizam palace case: SC lets *₹1,000* court fee be tested first",
+ "hook_b": "₹1,257 crore Nizam palace case: SC lets *₹1,000* court fee be tested first",
+ "tldr": "The Supreme Court declined to interfere with a Telangana HC order in a partition suit over five properties of the seventh Nizam, but allowed the court fee question to be decided as a preliminary issue, TOI reports.",
+ "beats": {
+  "what": "Prince Azmet Jah and Princess Shehkar Jah, children of the late Mukarram Jah, argued the claimant should pay fee on three-fourths of market value, not a fixed ₹1,000.",
+  "why": "Nawab Najaf Ali Khan, a grandson of the seventh Nizam, claims 1957 gift deeds to Mukarram Jah were never accepted, so the properties reverted to the Nizam.",
+  "care": "Falaknuma, Chowmahalla and King Kothi are among Hyderabad's best-known landmarks; the suit's outcome decides who owns a share."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🏰",
+    "label": "Dispute over 1957 gift deeds"
+   }
+  ],
+  "event": {
+   "icon": "⚖️",
+   "label": "SC leaves court-fee question open"
+  },
+  "effects": [
+   {
+    "icon": "📜",
+    "label": "Fee can be decided before trial"
+   },
+   {
+    "icon": "📜",
+    "label": "Suit stays in city civil court"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The SC said all HC findings are tentative and will not bind the later stage of the case."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Have you visited Chowmahalla or Falaknuma Palace?",
+   "opts": [
+    "Both",
+    "One of them",
+    "Not yet",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "Should fee questions be settled before a trial starts?",
+    "What happens to the King Kothi sale deed claim?"
+   ],
+   "facts": [
+    {
+     "big": "5",
+     "t": "The suit covers *5 properties*: Falaknuma, King Kothi, Chowmahalla, Purani Haveli and Ooty bungalows.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/five-nizam-properties-1257-crore-at-stake-supreme-court-leaves-court-fee-issue-open/articleshow/136346259.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "compare",
+   "l": "Court fee paid vs property value claimed",
+   "from": "₹1,257.5 cr",
+   "to": "₹1,000",
+   "tone": "neutral",
+   "verdict": "Heirs say the fee is too low; the claimant says a fixed fee applies to co-heirs."
+  },
+  {
+   "t": "timeline",
+   "l": "How the case got here",
+   "steps": [
+    {
+     "t": "Mar 21, 1957",
+     "e": "Nizam's gift deeds to Mukarram Jah"
+    },
+    {
+     "t": "Sep 18, 2026",
+     "e": "HC says fee can be decided at trial"
+    },
+    {
+     "t": "Dec 1, 2026",
+     "e": "SC lets fee be tested first"
+    }
+   ],
+   "tone": "neutral",
+   "verdict": "Ownership has not been finally decided."
+  },
+  {
+   "t": "big",
+   "v": "₹1,257 cr",
+   "l": "Value of five properties in the suit"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "₹1,257 cr",
+  "label": "Value of five properties in the suit",
+  "motion": "drift",
+  "scene": [
+   "🏰",
+   "⚖️",
+   "📜"
+  ]
+ },
+ "learn": {
+  "t": "Court fee = the fee a litigant pays to file a suit, often linked to the value claimed",
+  "show": true
+ },
+ "watch": "The city civil court may now decide the court-fee question before the partition suit goes further.",
+ "thread": "hyd-nizam-properties-1257-crore-supreme-court-court-fee-falaknuma-chowmahalla",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "Five Nizam properties, ₹1,257 crore at stake: Supreme Court leaves court fee issue open",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/five-nizam-properties-1257-crore-at-stake-supreme-court-leaves-court-fee-issue-open/articleshow/136346259.cms"
+  }
+ ],
+ "updated": 1796195415861,
+ "img": {
+  "u": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+  "c": "Times of India"
+ },
+ "fact": "A *₹1,257 crore* partition suit over Falaknuma, Chowmahalla was filed with ₹1,000 fee",
+ "twist": "The claimant seeks just a 0.44% share in the five properties, including two Ooty bungalows.",
+ "layer": "city",
+ "areas": [
+  "Falaknuma",
+  "Charminar",
+  "King Koti"
+ ]
+}

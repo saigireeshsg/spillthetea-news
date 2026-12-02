@@ -1,0 +1,151 @@
+{
+ "cat": "local",
+ "lead": "local",
+ "date": "2026-12-02",
+ "sort": "2026-12-02-85",
+ "order": 1,
+ "heat": 4,
+ "readSecs": 30,
+ "topic": "safety",
+ "hook": "Hyderabad flying schools logged *5 incidents* in 5 years, DGCA reports show",
+ "hook_b": "Hyderabad flying schools logged *5 incidents* in 5 years, DGCA reports show",
+ "tldr": "DGCA investigations blamed lapses in pilot training, instructor supervision and safety oversight for five incidents at flying schools in and around Hyderabad, TOI reports.",
+ "beats": {
+  "what": "Three of the five incidents involved Telangana State Aviation Academy aircraft; the others involved Flytech Aviation Academy and Wings Aviation. At least five trainees and one instructor were injured.",
+  "why": "DGCA reports say trainees were cleared for solo flights without enough landing proficiency, or schools skipped prescribed training procedures and regular assessments.",
+  "care": "If you or someone you know plans to train as a pilot in Hyderabad, training frequency and safety records differ between schools."
+ },
+ "map": {
+  "causes": [
+   {
+    "icon": "🛩️",
+    "label": "Trainees cleared solo without enough practice"
+   }
+  ],
+  "event": {
+   "icon": "📋",
+   "label": "DGCA flags training lapses"
+  },
+  "effects": [
+   {
+    "icon": "🎓",
+    "label": "Injuries to 5 trainees, 1 instructor"
+   },
+   {
+    "icon": "🎓",
+    "label": "Pressure on schools to fix oversight"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "k": "tea",
+   "title": "🆕 What's new",
+   "body": "The Federation of Indian Pilots says many schools admit large batches without adding capacity, so trainees fly only once or twice a week."
+  },
+  {
+   "k": "poll",
+   "vt": "stance",
+   "q": "Would you check a flying school's DGCA record before joining?",
+   "opts": [
+    "Yes, first thing",
+    "Maybe",
+    "Never thought of it",
+    "Not sure"
+   ]
+  },
+  {
+   "k": "dig",
+   "qs": [
+    "How often should trainee pilots fly to stay safe?",
+    "Who checks that schools track aircraft snags?"
+   ],
+   "facts": [
+    {
+     "big": "6",
+     "t": "At least *5 trainees and 1 instructor* were injured across the five incidents.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/5-incidents-in-5-yrs-hyds-flying-schools-run-into-safety-turbulence/articleshow/136346616.cms"
+    },
+    {
+     "big": "2-3x",
+     "t": "Trainees should fly *2-3 times a week*, the Federation of Indian Pilots says; many get 1-2.",
+     "s": "Times of India",
+     "u": "https://timesofindia.indiatimes.com/city/hyderabad/5-incidents-in-5-yrs-hyds-flying-schools-run-into-safety-turbulence/articleshow/136346616.cms"
+    }
+   ]
+  }
+ ],
+ "viz": [
+  {
+   "t": "stack",
+   "l": "Whose aircraft were involved (5 incidents)",
+   "parts": [
+    {
+     "l": "Telangana State Aviation Academy",
+     "v": 3
+    },
+    {
+     "l": "Flytech Aviation Academy",
+     "v": 1
+    },
+    {
+     "l": "Wings Aviation",
+     "v": 1
+    }
+   ],
+   "total": "5",
+   "tone": "bad",
+   "verdict": "Three of five incidents involved the state-run academy's aircraft; trainees were hurt."
+  },
+  {
+   "t": "compare",
+   "l": "Rest before solo flight",
+   "from": "60 min",
+   "to": "5 min",
+   "goodIfUp": true,
+   "tone": "bad",
+   "verdict": "Required rest vs what one trainee got, per DGCA."
+  },
+  {
+   "t": "big",
+   "v": "5",
+   "l": "Incidents in 5 years"
+  }
+ ],
+ "cover": {
+  "bg": [
+   "#10243d",
+   "#2a6fb0"
+  ],
+  "big": "5",
+  "label": "Incidents in 5 years",
+  "motion": "drift",
+  "scene": [
+   "🛩️",
+   "📋",
+   "🎓"
+  ]
+ },
+ "watch": "Whether TSAA responds to the DGCA findings; its CEO did not comment to TOI.",
+ "thread": "hyd-flying-schools-5-incidents-5-years-dgca-solo-flight-lapses-tsaa",
+ "sources": [
+  {
+   "name": "Times of India",
+   "title": "5 incidents in 5 yrs: Hyd's flying schools run into safety turbulence",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/5-incidents-in-5-yrs-hyds-flying-schools-run-into-safety-turbulence/articleshow/136346616.cms"
+  }
+ ],
+ "updated": 1796195415860,
+ "img": {
+  "u": "https://static.toiimg.com/thumb/msid-136346615,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+  "c": "Times of India"
+ },
+ "fact": "Hyderabad pilot-training schools had *5 incidents* in five years, DGCA found",
+ "twist": "One trainee was sent solo after just 5 minutes' rest; the school's own manual required an hour.",
+ "layer": "city",
+ "areas": [
+  "Begumpet",
+  "Hyderabad"
+ ]
+}
